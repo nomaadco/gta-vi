@@ -1335,15 +1335,283 @@
       "y": 300,
       "name": "Bayside Apartment mags (2)",
       "area": "Vice City"
+    },
+    {
+      "id": "pin-parlor-inked-mermaid",
+      "type": "tattoo",
+      "x": 345,
+      "y": 440,
+      "name": "The Inked Mermaid",
+      "area": "Key Lento · American traditional"
+    },
+    {
+      "id": "pin-parlor-layin-ink",
+      "type": "tattoo",
+      "x": 600,
+      "y": 330,
+      "name": "Layin' Ink",
+      "area": "Hamlet · Black and gray"
+    },
+    {
+      "id": "pin-parlor-dominion-ink",
+      "type": "tattoo",
+      "x": 640,
+      "y": 320,
+      "name": "Dominion Ink",
+      "area": "Little Cuba / Downtown · Anime"
+    },
+    {
+      "id": "pin-parlor-hyper-ink",
+      "type": "tattoo",
+      "x": 630,
+      "y": 340,
+      "name": "Hyper Ink",
+      "area": "Little Cuba · Illustrative"
+    },
+    {
+      "id": "pin-parlor-cross-my-heart",
+      "type": "tattoo",
+      "x": 655,
+      "y": 300,
+      "name": "Cross My Heart Tattoos",
+      "area": "North of Panos Square · New school"
+    },
+    {
+      "id": "pin-parlor-inkomplete",
+      "type": "tattoo",
+      "x": 620,
+      "y": 355,
+      "name": "Inkomplete Tattoo Co.",
+      "area": "Little Cuba / Rockridge · Old school"
+    },
+    {
+      "id": "pin-parlor-twa-ponya",
+      "type": "tattoo",
+      "x": 670,
+      "y": 330,
+      "name": "Twa Ponya Tattoo",
+      "area": "Bohemia / La Perle · Neo-traditional"
+    },
+    {
+      "id": "pin-parlor-black-spot",
+      "type": "tattoo",
+      "x": 700,
+      "y": 350,
+      "name": "Black Spot Tattoo",
+      "area": "Vice Beach / Ocean Beach · Geometric and blackwork"
+    },
+    {
+      "id": "pin-parlor-electric-fang",
+      "type": "tattoo",
+      "x": 645,
+      "y": 285,
+      "name": "Electric Fang Tattoo",
+      "area": "Hub Gallery, Coral Ave, Stockyard · New school (FAILE designs)"
+    },
+    {
+      "id": "pin-parlor-blood-sugar",
+      "type": "tattoo",
+      "x": 450,
+      "y": 210,
+      "name": "Blood Sugar Tattoo",
+      "area": "Ambrosia · Lettering"
+    },
+    {
+      "id": "pin-parlor-freedom-tattoo",
+      "type": "tattoo",
+      "x": 535,
+      "y": 165,
+      "name": "Freedom Tattoo",
+      "area": "Port Gellhorn · Stick and poke"
     }
   ],
-  "tattoos": [],
+  "tattoos": [
+    {
+      "id": "tat-anchor",
+      "name": "Anchor",
+      "where": "The Inked Mermaid · Head and neck",
+      "price": "$53",
+      "note": "Cheapest tattoo in the game"
+    },
+    {
+      "id": "tat-battle-royale",
+      "name": "Battle Royale",
+      "where": "The Inked Mermaid · Back",
+      "price": "$8,120"
+    },
+    {
+      "id": "tat-duality-patchwork",
+      "name": "Duality Patchwork",
+      "where": "The Inked Mermaid · Front legs",
+      "price": "$5,790"
+    },
+    {
+      "id": "tat-deathlock-patchwork",
+      "name": "Deathlock Patchwork",
+      "where": "The Inked Mermaid · Left leg",
+      "price": "$4,540"
+    },
+    {
+      "id": "tat-folklore-frog-patchwork",
+      "name": "Folklore Frog Patchwork",
+      "where": "The Inked Mermaid · Right arm",
+      "price": "$3,095"
+    },
+    {
+      "id": "tat-unnatural-death-patchwork",
+      "name": "Unnatural Death Patchwork",
+      "where": "The Inked Mermaid · Left arm",
+      "price": "$2,400"
+    },
+    {
+      "id": "tat-winged-tiger",
+      "name": "Winged Tiger",
+      "where": "The Inked Mermaid · Torso",
+      "price": "$2,340"
+    },
+    {
+      "id": "tat-eastern-dragon",
+      "name": "Eastern Dragon",
+      "where": "The Inked Mermaid · Back",
+      "price": "$1,975"
+    },
+    {
+      "id": "tat-cowboy",
+      "name": "Cowboy",
+      "where": "The Inked Mermaid · Back right leg",
+      "price": "$1,355"
+    },
+    {
+      "id": "tat-virtue-vice",
+      "name": "Virtue & Vice",
+      "where": "The Inked Mermaid · Front legs",
+      "price": "$9,410",
+      "note": "Lucia (one source)"
+    },
+    {
+      "id": "tat-garden-of-eden",
+      "name": "Garden of Eden",
+      "where": "The Inked Mermaid · Back",
+      "price": "$5,970",
+      "note": "Lucia (one source)"
+    },
+    {
+      "id": "tat-deathly-duo",
+      "name": "Deathly Duo",
+      "where": "Layin' Ink · Back",
+      "price": "$7,560"
+    },
+    {
+      "id": "tat-bubblegum-power",
+      "name": "Bubblegum Power",
+      "where": "Dominion Ink · Back",
+      "price": "$13,500"
+    },
+    {
+      "id": "tat-sky-battle",
+      "name": "Sky Battle",
+      "where": "Dominion Ink",
+      "price": "$14,700",
+      "note": "Shop not confirmed"
+    },
+    {
+      "id": "tat-romantic-lady",
+      "name": "Romantic Lady",
+      "where": "Dominion Ink",
+      "price": "$12,300"
+    },
+    {
+      "id": "tat-blossoming-snake",
+      "name": "Blossoming Snake",
+      "where": "Dominion Ink",
+      "price": "$10,280"
+    },
+    {
+      "id": "tat-three-eyed-dog-witch",
+      "name": "Three-Eyed Dog Witch",
+      "where": "Hyper Ink · Torso",
+      "price": "$12,285"
+    },
+    {
+      "id": "tat-chained-three-eyed-dog",
+      "name": "Chained Three-Eyed Dog",
+      "where": "Hyper Ink",
+      "price": "$11,640"
+    },
+    {
+      "id": "tat-female-assassin",
+      "name": "Female Assassin",
+      "where": "Cross My Heart Tattoos · Back",
+      "price": "$8,720"
+    },
+    {
+      "id": "tat-fatalitas",
+      "name": "Fatalitas",
+      "where": "Inkomplete Tattoo Co. · Back",
+      "price": "$9,700"
+    },
+    {
+      "id": "tat-trailing-ram-skull",
+      "name": "Trailing Ram Skull",
+      "where": "Twa Ponya Tattoo · Back",
+      "price": "$8,250"
+    },
+    {
+      "id": "tat-bunching-floral",
+      "name": "Bunching Floral",
+      "where": "Twa Ponya Tattoo",
+      "price": "$3,950"
+    },
+    {
+      "id": "tat-gorilla-king",
+      "name": "Gorilla King",
+      "where": "Twa Ponya Tattoo",
+      "price": "$2,810"
+    },
+    {
+      "id": "tat-floral-mandala",
+      "name": "Floral Mandala",
+      "where": "Black Spot Tattoo · Right leg",
+      "price": "$14,500"
+    },
+    {
+      "id": "tat-a-call-to-adventure",
+      "name": "A Call to Adventure",
+      "where": "Electric Fang Tattoo · Back",
+      "price": "$5,130",
+      "note": "Ultimate Edition"
+    },
+    {
+      "id": "tat-ill-bleed-after-you",
+      "name": "I'll Bleed After You",
+      "where": "Blood Sugar Tattoo · Left leg",
+      "price": "$4,220"
+    },
+    {
+      "id": "tat-danse-macabre",
+      "name": "Danse Macabre",
+      "where": "Freedom Tattoo · Back",
+      "price": "$3,290"
+    }
+  ],
   "clothing": [
     {
       "id": "donnie-aviators",
       "name": "Donnie's Aviator Glasses",
       "where": "Don Gone, in Donnie's trailer",
       "price": "Free"
+    },
+    {
+      "id": "peewees-cap-tee",
+      "name": "Peewees cap and T-shirt",
+      "where": "Solve the 4 Peewees billboard clues, then see the manager in Belville",
+      "price": "Free"
+    },
+    {
+      "id": "stock-305",
+      "name": "Stock 305 streetwear",
+      "where": "Stockyard, NE 15th St (Ultimate Edition)",
+      "price": "Shop"
     }
   ],
   "hundred": [
@@ -1436,6 +1704,501 @@
       "id": "true-100",
       "name": "True 100%",
       "reward": "Every set maxed plus every optional and stranger mission"
+    }
+  ],
+  "parlors": [
+    {
+      "id": "parlor-inked-mermaid",
+      "name": "The Inked Mermaid",
+      "where": "Key Lento, Leonida Keys",
+      "price": "$53 to $8,120",
+      "style": "American traditional",
+      "note": "Biggest menu (65+ tattoos) plus piercings. First shop you can reach, near Jason's house. Big pieces need a bank account."
+    },
+    {
+      "id": "parlor-layin-ink",
+      "name": "Layin' Ink",
+      "where": "Hamlet, Vice City",
+      "price": "$450 to $7,560",
+      "style": "Black and gray"
+    },
+    {
+      "id": "parlor-dominion-ink",
+      "name": "Dominion Ink",
+      "where": "Little Cuba / Downtown, Vice City",
+      "price": "$55 to $14,700",
+      "style": "Anime",
+      "note": "Only anime shop. Grillz up to $22,000."
+    },
+    {
+      "id": "parlor-hyper-ink",
+      "name": "Hyper Ink",
+      "where": "Little Cuba, Vice City",
+      "price": "$70 to $12,285",
+      "style": "Illustrative"
+    },
+    {
+      "id": "parlor-cross-my-heart",
+      "name": "Cross My Heart Tattoos",
+      "where": "North of Panos Square, Vice City",
+      "price": "$180 to $8,720",
+      "style": "New school"
+    },
+    {
+      "id": "parlor-inkomplete",
+      "name": "Inkomplete Tattoo Co.",
+      "where": "Little Cuba / Rockridge, Vice City",
+      "price": "$95 to $9,700",
+      "style": "Old school",
+      "note": "Grillz"
+    },
+    {
+      "id": "parlor-twa-ponya",
+      "name": "Twa Ponya Tattoo",
+      "where": "Bohemia / La Perle, Vice City",
+      "price": "$190 to $8,250",
+      "style": "Neo-traditional",
+      "note": "Lip and nose piercings"
+    },
+    {
+      "id": "parlor-black-spot",
+      "name": "Black Spot Tattoo",
+      "where": "Vice Beach / Ocean Beach, Vice City",
+      "price": "$210 to $14,500",
+      "style": "Geometric and blackwork",
+      "note": "Floral Mandala ($14,500) may be the priciest tattoo in the game"
+    },
+    {
+      "id": "parlor-electric-fang",
+      "name": "Electric Fang Tattoo",
+      "where": "Hub Gallery, Coral Ave, Stockyard, Vice City",
+      "price": "$55 to $5,130",
+      "style": "New school (FAILE designs)",
+      "note": "Ultimate Edition only. 50+ FAILE designs."
+    },
+    {
+      "id": "parlor-blood-sugar",
+      "name": "Blood Sugar Tattoo",
+      "where": "Ambrosia, Kelly County",
+      "price": "$130 to $4,220",
+      "style": "Lettering"
+    },
+    {
+      "id": "parlor-freedom-tattoo",
+      "name": "Freedom Tattoo",
+      "where": "Port Gellhorn, Kelly County",
+      "price": "$170 to $3,290",
+      "style": "Stick and poke",
+      "note": "Cheap head and neck pieces"
+    }
+  ],
+  "stores": [
+    {
+      "id": "store-slinger-southside",
+      "name": "Slinger",
+      "where": "Southside, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-slinger-peacock-bay",
+      "name": "Slinger",
+      "where": "Peacock Bay, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-slinger-tequesta",
+      "name": "Slinger",
+      "where": "Tequesta, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-slinger-downtown",
+      "name": "Slinger",
+      "where": "Downtown, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-suburban-vice-city",
+      "name": "Suburban",
+      "where": "Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-urban-legendz-vice-city",
+      "name": "Urban Legendz",
+      "where": "Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-drip-drops-vice-city",
+      "name": "Drip Drops",
+      "where": "Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-stock-305-stockyard-ne-15th-st",
+      "name": "Stock 305",
+      "where": "Stockyard, NE 15th St, Vice City",
+      "tier": "Casual & Street",
+      "note": "Ultimate Edition shop, open from Chapter 1"
+    },
+    {
+      "id": "store-slinger-decor-district",
+      "name": "Slinger",
+      "where": "Decor District, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-this-that-decor-district",
+      "name": "This / That",
+      "where": "Decor District, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-slinger-ocean-beach",
+      "name": "Slinger",
+      "where": "Ocean Beach, Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-mid-ocean-beach-1",
+      "name": "Mid",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-this-that-ocean-beach-1",
+      "name": "This / That",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-mid-ocean-beach-2",
+      "name": "Mid",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-this-that-ocean-beach-2",
+      "name": "This / That",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-this-that-waning-sands",
+      "name": "This / That",
+      "where": "Waning Sands, Leonard County",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-mid-waning-sands",
+      "name": "Mid",
+      "where": "Waning Sands, Leonard County",
+      "tier": "Casual & Street"
+    },
+    {
+      "id": "store-alpha-sports-downtown",
+      "name": "Alpha Sports",
+      "where": "Downtown, Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-endzone-downtown",
+      "name": "Endzone",
+      "where": "Downtown, Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-eris-vice-city",
+      "name": "Eris",
+      "where": "Vice City",
+      "tier": "Sportswear",
+      "note": "Gym clothes"
+    },
+    {
+      "id": "store-alpha-sports-ocean-beach-1",
+      "name": "Alpha Sports",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-endzone-ocean-beach-1",
+      "name": "Endzone",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-alpha-sports-ocean-beach-2",
+      "name": "Alpha Sports",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-endzone-ocean-beach-2",
+      "name": "Endzone",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-alpha-sports-ocean-beach-3",
+      "name": "Alpha Sports",
+      "where": "Ocean Beach (3), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-alpha-sports-ocean-beach-4",
+      "name": "Alpha Sports",
+      "where": "Ocean Beach (4), Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-endzone-washington-beach",
+      "name": "Endzone",
+      "where": "Washington Beach, Vice City",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-alpha-sports-waning-sands",
+      "name": "Alpha Sports",
+      "where": "Waning Sands, Leonard County",
+      "tier": "Sportswear"
+    },
+    {
+      "id": "store-nola-capri",
+      "name": "Nola",
+      "where": "Capri, Leonida Keys",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-ferruccio-tucci-capri",
+      "name": "Ferruccio Tucci",
+      "where": "Capri, Leonida Keys",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-nola-peacock-bay",
+      "name": "Nola",
+      "where": "Peacock Bay, Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-nola-ocean-beach-1",
+      "name": "Nola",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-ferruccio-tucci-ocean-beach-1",
+      "name": "Ferruccio Tucci",
+      "where": "Ocean Beach (1), Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-nola-ocean-beach-2",
+      "name": "Nola",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-ferruccio-tucci-ocean-beach-2",
+      "name": "Ferruccio Tucci",
+      "where": "Ocean Beach (2), Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-nola-decor-district",
+      "name": "Nola",
+      "where": "Decor District, Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-ferruccio-tucci-decor-district",
+      "name": "Ferruccio Tucci",
+      "where": "Decor District, Vice City",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-ferruccio-tucci-waning-sands",
+      "name": "Ferruccio Tucci",
+      "where": "Waning Sands, Leonard County",
+      "tier": "Formal"
+    },
+    {
+      "id": "store-leroys-leonida-keys",
+      "name": "Leroy's",
+      "where": "Leonida Keys",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-the-wonder-whale-key-lento",
+      "name": "The Wonder Whale",
+      "where": "Key Lento, Leonida Keys",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-billies-key-lento-gift-shop-key-lento",
+      "name": "Billie's Key Lento Gift Shop",
+      "where": "Key Lento, Leonida Keys",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-key-lento-kahuna-key-lento",
+      "name": "Key Lento Kahuna",
+      "where": "Key Lento, Leonida Keys",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-lost-mines-souvenirs-leonida-keys",
+      "name": "Lost Mines Souvenirs",
+      "where": "Leonida Keys",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-souvenir-shop-vice-city",
+      "name": "Souvenir Shop",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-dollar-domain-vice-city",
+      "name": "Dollar Domain",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-little-cuba-souvenir-store-little-cuba",
+      "name": "Little Cuba Souvenir Store",
+      "where": "Little Cuba, Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-telegraphe-vice-city",
+      "name": "Telegraphe",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-sea-swell-gifts-vice-city",
+      "name": "Sea Swell Gifts",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-starboard-souvenirs-vice-city",
+      "name": "Starboard Souvenirs",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-vice-style-vice-city",
+      "name": "Vice Style",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-sunshine-sallys-vice-city",
+      "name": "Sunshine Sally's",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-dock-ring-souvenirs-vice-city",
+      "name": "Dock Ring Souvenirs",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-coquina-box-vice-city",
+      "name": "Coquina Box",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-knick-knack-paddle-shack-vice-city",
+      "name": "Knick Knack Paddle Shack",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-island-gifts-vice-city",
+      "name": "Island Gifts",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-washed-ashore-souvenirs-vice-city",
+      "name": "Washed Ashore Souvenirs",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-coastal-souvenirs-vice-city",
+      "name": "Coastal Souvenirs",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-deluge-swimwear-vice-city",
+      "name": "De'luge Swimwear",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-larrys-lagoon-vice-city",
+      "name": "Larry's Lagoon",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-waves-vice-city",
+      "name": "Waves",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-gifts-a-gogo-vice-city",
+      "name": "Gifts A GoGo",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-beach-please-vice-city",
+      "name": "Beach Please",
+      "where": "Vice City",
+      "tier": "Souvenir & Swimwear"
+    },
+    {
+      "id": "store-nifty-threads-island-wear-leonida-keys",
+      "name": "Nifty Threads Island Wear",
+      "where": "Leonida Keys",
+      "tier": "Thrift"
+    },
+    {
+      "id": "store-hamlet-thrift-hamlet",
+      "name": "Hamlet Thrift",
+      "where": "Hamlet, Vice City",
+      "tier": "Thrift"
+    },
+    {
+      "id": "store-alines-thrift-store-vice-city",
+      "name": "Aline's Thrift Store",
+      "where": "Vice City",
+      "tier": "Thrift",
+      "note": "'90s sportswear"
+    },
+    {
+      "id": "store-dr-froogal-vice-city",
+      "name": "Dr Froogal",
+      "where": "Vice City",
+      "tier": "Thrift",
+      "note": "Worn graphic tees"
+    },
+    {
+      "id": "store-bargain-world-kelly-county",
+      "name": "Bargain World",
+      "where": "Kelly County",
+      "tier": "Thrift",
+      "note": "Worn graphic tees"
     }
   ]
 }
