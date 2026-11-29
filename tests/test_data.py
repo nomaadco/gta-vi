@@ -14,7 +14,7 @@ PROG = json.loads((ROOT / "data" / "progress.json").read_text(encoding="utf-8"))
 def checkable_ids():
     ids = []
     for ch in CAT["story"]:
-        ids += [m["id"] for m in ch["missions"]]
+        ids += [m["id"] for m in ch["missions"] + ch.get("side", [])]
     for g in CAT["missables"]:
         ids += [i["id"] for i in g["items"]]
     ids += [p["id"] for p in CAT["pins"]]
