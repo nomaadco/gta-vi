@@ -77,7 +77,18 @@
     "miss-capri-shotgun": true,
     "miss-vicki-dance": true,
     "miss-wyman-buggy": true,
-    "miss-impounded": true
+    "miss-impounded": true,
+    "pick-up-and-drop-off-groceries": true,
+    "buy-flowers": true,
+    "buy-lucia-a-necklace": true,
+    "get-the-chop": true,
+    "get-lucias-clothes": true,
+    "find-the-lost-drugs": true,
+    "clock-out": true,
+    "search-the-dive-sites": true,
+    "check-in-with-kenton": true,
+    "maritime-dispute": true,
+    "catch-a-bigger-fish": true
   },
   "counts": {
     "shipwrecks": 6,
