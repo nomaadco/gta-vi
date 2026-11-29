@@ -273,9 +273,17 @@ const views = {
   <p class="foot">Rough sketch map for now. Pins get added as you find things or as the nightly update brings them in.</p></section>`;
  },
  style(){
-  const sec = (title, list, empty) => `<section class="panel"><div class="chhead"><h2>${title}</h2><span class="num">${list.filter(x=>isDone(x.id)).length}/${list.length} owned</span></div>
-   ${list.length?`<div class="cards">${list.map(x=>`<div class="card${isDone(x.id)?" done":""}" data-own="${esc(x.id)}" tabindex="0" role="button"><b>${esc(x.name)}</b><span class="k">${esc(x.where)}${x.price?" · "+esc(x.price):""}</span><span class="k">${isDone(x.id)?"Owned":"Tap to mark owned"}</span></div>`).join("")}</div>`:`<p class="foot">${empty}</p>`}</section>`;
-  return sec("Tattoos", C.tattoos, "The tattoo catalog fills in from the nightly update.") + sec("Clothing", C.clothing, "The clothing catalog fills in from the nightly update.");
+  const card = (x, verb, extra) => `<div class="card${isDone(x.id)?" done":""}" data-own="${esc(x.id)}" tabindex="0" role="button"><b>${esc(x.name)}</b><span class="k">${esc(x.where)}${x.price?" · "+esc(x.price):""}</span>${extra||""}${x.note?`<span class="k">${esc(x.note)}</span>`:""}<span class="k" style="color:${isDone(x.id)?"var(--ok)":"var(--muted)"}">${isDone(x.id)?verb:"Tap to mark "+verb.toLowerCase()}</span></div>`;
+  const head = (title, list, verb) => `<div class="chhead"><h2>${title}</h2><span class="num">${list.filter(x=>isDone(x.id)).length}/${list.length} ${verb.toLowerCase()}</span></div>`;
+  const regions = [...new Set(C.stores.map(s=>s.where.split(", ").pop()))], reg = ui.region || "All";
+  const stores = C.stores.filter(s => reg==="All" || s.where.endsWith(reg));
+  const tiers = [...new Set(C.stores.map(s=>s.tier))];
+  return `<section class="panel">${head("Tattoo parlors", C.parlors, "Visited")}<div class="cards">${C.parlors.map(x=>card(x,"Visited",`<span class="k" style="color:var(--fg)">${esc(x.style)}</span>`)).join("")}</div></section>
+   <section class="panel">${head("Tattoos worth knowing", C.tattoos, "Owned")}<p class="foot">The cheapest, the priciest, and the big signature pieces. The nightly update adds more.</p><div class="cards">${C.tattoos.map(x=>card(x,"Owned")).join("")}</div></section>
+   <section class="panel">${head("Clothing stores", C.stores, "Visited")}
+    <div class="filters">${["All",...regions].map(r=>`<label><input type="radio" name="reg" data-reg="${esc(r)}"${r===reg?" checked":""}>${esc(r)}</label>`).join("")}</div>
+    ${tiers.map(tr=>{ const l = stores.filter(s=>s.tier===tr); return l.length?`<h3 style="margin-top:14px">${esc(tr)} <span class="num">${l.filter(x=>isDone(x.id)).length}/${l.length}</span></h3><div class="cards">${l.map(x=>card(x,"Visited")).join("")}</div>`:"" }).join("")}</section>
+   <section class="panel">${head("Special clothing", C.clothing, "Owned")}<div class="cards">${C.clothing.map(x=>card(x,"Owned")).join("")}</div></section>`;
  },
  hundred(){
   return `<div class="banner">What you get for finishing each set. Rewards fill in as guides confirm them.</div><section class="panel"><div class="list">${C.hundred.map(h=>chk(h.id, esc(h.name), esc(h.reward))).join("")}</div></section>`;
@@ -310,6 +318,7 @@ function bind(){
  app.querySelectorAll("input[data-id]").forEach(el => el.onchange = () => { setDone(el.dataset.id, el.checked); render() });
  app.querySelectorAll(".spoil").forEach(el => el.closest("label").addEventListener("click", e => { if (!el.classList.contains("show")) { e.preventDefault(); el.classList.add("show") } }));
  app.querySelectorAll("[data-reveal]").forEach(b => b.onclick = () => app.querySelectorAll(`[data-sp="${b.dataset.reveal}"]`).forEach(x=>x.classList.add("show")));
+ app.querySelectorAll("input[data-reg]").forEach(el => el.onchange = () => { ui.region = el.dataset.reg; saveUi(); render() });
  app.querySelectorAll("[data-own]").forEach(c => { const f = () => { setDone(c.dataset.own, !isDone(c.dataset.own)); render() }; c.onclick = f; c.onkeydown = e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); f() } } });
  app.querySelectorAll("[data-inc]").forEach(b => b.onclick = () => { setCount(b.dataset.inc, (P.counts[b.dataset.inc]||0)+1); render() });
  app.querySelectorAll("[data-dec]").forEach(b => b.onclick = () => { setCount(b.dataset.dec, (P.counts[b.dataset.dec]||0)-1); render() });
