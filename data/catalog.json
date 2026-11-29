@@ -1,31 +1,194 @@
 {
   "story": [
     {
+      "id": "ch0",
+      "name": "Prologue",
+      "missions": [
+        {
+          "id": "prologue",
+          "name": "Prologue"
+        }
+      ],
+      "side": []
+    },
+    {
       "id": "ch1",
       "name": "Chapter 1 · Leonida Keys",
       "missions": [
         {
-          "id": "feng-shui",
-          "name": "Feng Shui"
+          "id": "gone-fishing",
+          "name": "Gone Fishing"
         },
         {
-          "id": "coming-home",
-          "name": "Coming Home"
+          "id": "gear-up",
+          "name": "Gear Up (Pick Up Another Gun)"
+        },
+        {
+          "id": "lab-fees",
+          "name": "Lab Fees (Collect Brian's Rent)"
+        },
+        {
+          "id": "just-a-scratch",
+          "name": "Just a Scratch (Fix Your Car)"
+        },
+        {
+          "id": "unwanted-attention",
+          "name": "Unwanted Attention (Go See Cal)"
+        },
+        {
+          "id": "pipework",
+          "name": "Pipework (Collect Mandy's Rent)"
+        },
+        {
+          "id": "hey-arnold",
+          "name": "Hey Arnold! (Meet Brian)"
         },
         {
           "id": "island-dreams",
-          "name": "Island Dreams"
+          "name": "Island Dreams (Work for Kenton)"
+        },
+        {
+          "id": "feng-shui",
+          "name": "Feng Shui (Meet Cal)"
+        },
+        {
+          "id": "coming-home",
+          "name": "Coming Home (Lucia's Release)"
+        },
+        {
+          "id": "clean-up-after-donnie",
+          "name": "Clean Up After Donnie (Donnie's Drop)"
+        },
+        {
+          "id": "buck-me",
+          "name": "Buck Me (Set Up Bank Account)"
+        },
+        {
+          "id": "down-to-earth",
+          "name": "Down to Earth (Meet Brian)"
+        },
+        {
+          "id": "deposit-cash-into-buckme",
+          "name": "Deposit Cash Into BuckMe"
+        },
+        {
+          "id": "save-for-the-future",
+          "name": "Save for the Future"
+        },
+        {
+          "id": "day-release",
+          "name": "Day Release (Meet Mattia & Kat)"
+        },
+        {
+          "id": "clear-skies",
+          "name": "Clear Skies (Join Donnie On A Job)"
+        },
+        {
+          "id": "building-a-life",
+          "name": "Building a Life"
+        },
+        {
+          "id": "swamped",
+          "name": "Swamped (Meet Brian)"
         },
         {
           "id": "don-gone",
-          "name": "Don Gone",
-          "note": "Grab Donnie's Aviator Glasses and revolver in the trailer, and the H&L .38 from the car trunk before destroying the car."
+          "name": "Don Gone (Head to Donnie's Trailer)",
+          "flag": "Grab Donnie's Aviator Glasses and revolver in the trailer, and the H&L .38 from the car trunk before destroying the car."
+        },
+        {
+          "id": "donnies-lost-drugs",
+          "name": "Donnie's Lost Drugs"
+        },
+        {
+          "id": "recalibration",
+          "name": "Recalibration (Talk to Lucia)"
         },
         {
           "id": "tourist-trap",
-          "name": "Tourist Trap",
-          "flag": "pnr",
-          "note": "Chapter 1 cash resets after this. Only family savings carries over."
+          "name": "Tourist Trap (Take Up Mattia's Offer)",
+          "note": "Chapter 1 cash resets after this. Only family savings carries over.",
+          "flag": "pnr"
+        },
+        {
+          "id": "home-sweet-home",
+          "name": "Home Sweet Home"
+        },
+        {
+          "id": "discharge-time",
+          "name": "Discharge Time"
+        }
+      ],
+      "side": [
+        {
+          "id": "get-shirleys-rum",
+          "name": "Get Shirley's Rum",
+          "note": "Chapter 1 only",
+          "flag": "miss"
+        },
+        {
+          "id": "steal-the-scooter",
+          "name": "Steal the Scooter",
+          "note": "Chapter 1 only",
+          "flag": "miss"
+        },
+        {
+          "id": "pick-up-and-drop-off-groceries",
+          "name": "Pick up and drop off groceries"
+        },
+        {
+          "id": "buy-flowers",
+          "name": "Buy Flowers"
+        },
+        {
+          "id": "buy-lucia-a-necklace",
+          "name": "Buy Lucia a Necklace"
+        },
+        {
+          "id": "get-the-chop",
+          "name": "Get The Chop"
+        },
+        {
+          "id": "get-lucias-clothes",
+          "name": "Get Lucia's Clothes"
+        },
+        {
+          "id": "find-the-lost-drugs",
+          "name": "Find the Lost Drugs"
+        },
+        {
+          "id": "clock-out",
+          "name": "Clock Out"
+        },
+        {
+          "id": "search-the-dive-sites",
+          "name": "Search the Dive Sites (Kenton's shipwrecks)"
+        },
+        {
+          "id": "check-in-with-kenton",
+          "name": "Check in with Kenton"
+        },
+        {
+          "id": "maritime-dispute",
+          "name": "Maritime Dispute (Stop by Kenton's Shop)"
+        },
+        {
+          "id": "catch-a-bigger-fish",
+          "name": "Catch a Bigger Fish (Cal)"
+        },
+        {
+          "id": "skunk-apeology-101",
+          "name": "Skunk Apeology 101 (Kirk)",
+          "note": "Night only"
+        },
+        {
+          "id": "search-for-tree-effigies",
+          "name": "Search for Tree Effigies (Kirk)"
+        },
+        {
+          "id": "advanced-skunk-apeonomics",
+          "name": "Advanced Skunk Apeonomics (Kirk)",
+          "note": "Night only"
         }
       ]
     },
@@ -34,16 +197,84 @@
       "name": "Chapter 2 · Paradise Lost",
       "missions": [
         {
+          "id": "whats-in-the-bag",
+          "name": "What's in the Bag?"
+        },
+        {
+          "id": "take-care-of-jason",
+          "name": "Take Care of Jason (Play Nurse)"
+        },
+        {
+          "id": "overnight-charges",
+          "name": "Overnight Charges (See Linda)"
+        },
+        {
+          "id": "just-moved-in",
+          "name": "Just Moved In"
+        },
+        {
+          "id": "girls-trip",
+          "name": "Girl's Trip (Find Painkillers)"
+        },
+        {
+          "id": "moses",
+          "name": "Moses (Take A Vehicle to Moses)"
+        },
+        {
+          "id": "new-look",
+          "name": "New Look"
+        },
+        {
+          "id": "how-do-i-look",
+          "name": "How Do I Look?"
+        },
+        {
+          "id": "painkiller-supplier",
+          "name": "Painkiller Supplier"
+        },
+        {
+          "id": "ambulance-chaser",
+          "name": "Ambulance Chaser (Move the Ambulance)"
+        },
+        {
           "id": "behind-on-payments",
           "name": "Behind on Payments"
         },
         {
-          "id": "daily-driver",
-          "name": "Daily Driver"
+          "id": "slam-dunk",
+          "name": "Slam Dunk (Find Painkillers)"
         },
         {
-          "id": "slam-dunk",
-          "name": "Slam Dunk"
+          "id": "daily-driver",
+          "name": "Daily Driver (Steal the Crawler for Moses)"
+        },
+        {
+          "id": "breakfast-run",
+          "name": "Breakfast Run (Check on Jason)"
+        },
+        {
+          "id": "coffee-break",
+          "name": "Coffee Break"
+        },
+        {
+          "id": "prepare-for-vice-city",
+          "name": "Prepare for Vice City"
+        },
+        {
+          "id": "afternoon-delight",
+          "name": "Afternoon Delight (Rob Vicki's Boss)"
+        },
+        {
+          "id": "checking-out",
+          "name": "Checking Out (Move to Vice City)",
+          "note": "Needs $15k saved. Make a manual save first.",
+          "flag": "pnr"
+        }
+      ],
+      "side": [
+        {
+          "id": "pick-up-a-gun",
+          "name": "Pick Up A Gun"
         },
         {
           "id": "feed-the-cats",
@@ -51,29 +282,74 @@
         },
         {
           "id": "recover-delores",
-          "name": "Recover Delores"
-        },
-        {
-          "id": "pick-up-a-gun",
-          "name": "Pick Up a Gun"
+          "name": "Recover Delores",
+          "note": "Jason's burned Key Lento house, under the back stairs"
         },
         {
           "id": "sell-declasse-van",
           "name": "Sell the stolen Declasse van to Moses"
         },
         {
-          "id": "breakfast-run",
-          "name": "Breakfast Run"
+          "id": "check-out-mckittrick-farm",
+          "name": "Check Out McKittrick Farm (Kyle)",
+          "note": "Keep Kyle alive or lose the rest of his missions"
         },
         {
-          "id": "coffee-break",
-          "name": "Coffee Break"
+          "id": "collect-chemicals-for-kyle",
+          "name": "Collect Chemicals for Kyle"
         },
         {
-          "id": "checking-out",
-          "name": "Checking Out",
-          "flag": "pnr",
-          "note": "Needs $15k saved. Make a manual save first."
+          "id": "thrillbillies",
+          "name": "Thrillbillies (Billy)"
+        },
+        {
+          "id": "twist-wrist-smash-grab",
+          "name": "Twist Wrist, Smash, Grab (Billy)"
+        },
+        {
+          "id": "hit-avery-pawn",
+          "name": "Hit Avery Pawn"
+        },
+        {
+          "id": "hit-kingpin-bowling",
+          "name": "Hit Kingpin Bowling"
+        },
+        {
+          "id": "impounded-vehicle",
+          "name": "Impounded Vehicle"
+        },
+        {
+          "id": "veteran-hunted",
+          "name": "Veteran Hunted (Bret)",
+          "who": "Jason"
+        },
+        {
+          "id": "gellhorns-missing-tourists",
+          "name": "Gellhorn's Missing Tourists (Alvan)"
+        },
+        {
+          "id": "missing-person",
+          "name": "Missing Person (Alvan)"
+        },
+        {
+          "id": "steal-vehicles-for-moses",
+          "name": "Steal Vehicles for Moses"
+        },
+        {
+          "id": "collect-moses-gift",
+          "name": "Collect Moses' Gift"
+        },
+        {
+          "id": "brets-target-decks",
+          "name": "Bret's Target Decks"
+        },
+        {
+          "id": "the-impaler",
+          "name": "The Impaler (Billy)"
+        },
+        {
+          "id": "hometown-heroes",
+          "name": "Hometown Heroes (Billy)"
         }
       ]
     },
@@ -86,24 +362,279 @@
           "name": "Welcome to Vice City"
         },
         {
+          "id": "dealers-choice",
+          "name": "Dealer's Choice (Go See Dre'Quan)",
+          "who": "Jason"
+        },
+        {
+          "id": "dubious-provenance",
+          "name": "Dubious Provenance (Visit the Antique Store)"
+        },
+        {
+          "id": "mami-knows-best",
+          "name": "Mami Knows Best (Catch Up With Mia)",
+          "who": "Lucia"
+        },
+        {
+          "id": "here-kitty-kitty",
+          "name": "Here, Kitty Kitty (Speak with Tyrone)",
+          "who": "Jason"
+        },
+        {
+          "id": "send-money-to-lorena",
+          "name": "Send Money to Lorena"
+        },
+        {
+          "id": "encrypted-hard-drive",
+          "name": "Encrypted Hard Drive"
+        },
+        {
+          "id": "boobie-time",
+          "name": "Boobie Time (Talk to Boobie)",
+          "who": "Jason"
+        },
+        {
+          "id": "meet-the-heders",
+          "name": "Meet the Heders (Meet Brian & Lori)"
+        },
+        {
+          "id": "yasmanis-jewelry-jobs",
+          "name": "Yasmani's Jewelry Jobs",
+          "note": "Richardson Jewelry, Donovan Banks & Co, Casa de Empeno, then sell to Yasmani"
+        },
+        {
+          "id": "car-service",
+          "name": "Car Service (Steal The Car for Raul)",
+          "who": "Lucia"
+        },
+        {
+          "id": "send-more-money-to-lorena",
+          "name": "Send More Money to Lorena"
+        },
+        {
+          "id": "top-billing",
+          "name": "Top Billing (Watch the Real Dimez)"
+        },
+        {
+          "id": "first-impressions",
+          "name": "First Impressions (Meeting with Raul)"
+        },
+        {
+          "id": "crosstown-traffic",
+          "name": "Crosstown Traffic (Meet Raul)",
+          "who": "Lucia"
+        },
+        {
+          "id": "crosstown-traffic-karim",
+          "name": "Crosstown Traffic (Meet Karim)",
+          "who": "Jason"
+        },
+        {
           "id": "credit-check",
-          "name": "Credit Check",
-          "note": "Unlocks the Dye Pack Jammer for small banks."
+          "name": "Credit Check (Meet Raul's Crew)",
+          "note": "Unlocks the Dye Pack Jammer for small banks"
+        },
+        {
+          "id": "clonin-keys-makin-gs",
+          "name": "Clonin' Keys, Makin' GS (Steal the Zorrusso for Randy)"
+        },
+        {
+          "id": "ride-or-die",
+          "name": "Ride Or Die (Meet Dre'Quan)",
+          "who": "Jason"
+        },
+        {
+          "id": "rauls-next-job",
+          "name": "Raul's Next Job"
+        },
+        {
+          "id": "cartel-heist-scope-out-the-bank",
+          "name": "Cartel Heist: Scope Out the Bank"
+        },
+        {
+          "id": "cartel-heist-security-expert",
+          "name": "Cartel Heist: Security Expert"
+        },
+        {
+          "id": "caught-slipping",
+          "name": "Caught Slipping"
+        },
+        {
+          "id": "cartel-heist-heist-planning",
+          "name": "Cartel Heist: Heist Planning"
+        },
+        {
+          "id": "cartel-heist-company-property",
+          "name": "Cartel Heist: Company Property"
+        },
+        {
+          "id": "cartel-heist-safe-word",
+          "name": "Cartel Heist: Safe Word"
+        },
+        {
+          "id": "cartel-heist-the-missing-link",
+          "name": "Cartel Heist: The Missing Link",
+          "who": "Lucia"
+        },
+        {
+          "id": "cooties",
+          "name": "Cooties (Shoot the Music Video)"
+        },
+        {
+          "id": "cartel-heist-hidden-charges",
+          "name": "Cartel Heist: Hidden Charges"
+        },
+        {
+          "id": "bricked-up",
+          "name": "Bricked Up (Return to the Apartment)"
+        },
+        {
+          "id": "south-leonida-real-estate",
+          "name": "South Leonida Real Estate (Meet Mia)",
+          "who": "Lucia"
+        },
+        {
+          "id": "cartel-heist",
+          "name": "The Cartel Heist",
+          "note": "Last mission of Chapter 3. Manual save first.",
+          "flag": "pnr"
+        }
+      ],
+      "side": [
+        {
+          "id": "get-your-wheels",
+          "name": "Get Your Wheels"
+        },
+        {
+          "id": "join-a-street-race",
+          "name": "Join a Street Race (Yago)"
         },
         {
           "id": "race-against-yago",
           "name": "Race Against Yago",
-          "flag": "time",
-          "note": "Timed. Do it right away or Yago's Brother To Brother line locks."
+          "note": "Timed. Do it right away or Yago's last mission locks.",
+          "flag": "time"
+        },
+        {
+          "id": "bumper-to-bumper",
+          "name": "Bumper to Bumper (Mentor Yago)",
+          "who": "Jason"
         },
         {
           "id": "brother-to-brother",
-          "name": "Brother To Brother"
+          "name": "Brother To Brother (Back Up Yago)",
+          "who": "Jason"
         },
         {
-          "id": "cartel-heist",
-          "name": "Cartel Heist",
-          "flag": "pnr"
+          "id": "buddy",
+          "name": "Buddy? (Check on Kyle)"
+        },
+        {
+          "id": "mall-rats",
+          "name": "Mall Rats (Billy)",
+          "who": "Solo"
+        },
+        {
+          "id": "climbing-the-cellerichain",
+          "name": "Climbing the Cellerichain",
+          "who": "Lucia"
+        },
+        {
+          "id": "pay-the-cellerica-fee",
+          "name": "Pay the Cellerica Fee",
+          "who": "Lucia"
+        },
+        {
+          "id": "peach",
+          "name": "Peach! (Cellerica Initiation)",
+          "who": "Lucia"
+        },
+        {
+          "id": "read-the-label",
+          "name": "Read the Label (Cellerica Van)",
+          "who": "Lucia"
+        },
+        {
+          "id": "puff-puff-pass",
+          "name": "Puff Puff Pass",
+          "who": "Lucia"
+        },
+        {
+          "id": "yasmanis-atm-jobs",
+          "name": "Yasmani's ATM Jobs"
+        },
+        {
+          "id": "yasmanis-payday-loan-jobs",
+          "name": "Yasmani's Payday Loan Jobs"
+        },
+        {
+          "id": "steal-the-gold-blammer",
+          "name": "Steal the Gold Blammer"
+        },
+        {
+          "id": "yasmanis-bank-jobs",
+          "name": "Yasmani's Bank Jobs"
+        },
+        {
+          "id": "tail-the-security-van",
+          "name": "Tail the Security Van"
+        },
+        {
+          "id": "randys-wish-list",
+          "name": "Randy's Wish List",
+          "note": "About $200k total"
+        },
+        {
+          "id": "dale-mamba",
+          "name": "Dale Mamba (Randy)"
+        },
+        {
+          "id": "mansion-thrax",
+          "name": "Mansion Thrax (Randy)"
+        },
+        {
+          "id": "delivery-day",
+          "name": "Delivery Day (Randy)"
+        },
+        {
+          "id": "collect-the-tempesta",
+          "name": "Collect the Tempesta"
+        },
+        {
+          "id": "take-out-kitty-litter",
+          "name": "Take Out Kitty Litter (Tyrone)"
+        },
+        {
+          "id": "spin-on-this",
+          "name": "Spin On This (Tyrone)"
+        },
+        {
+          "id": "dunks-robbery-tips",
+          "name": "Dunk's Robbery Tips"
+        },
+        {
+          "id": "the-unknown-stuntman",
+          "name": "The Unknown Stuntman (Papa Audacity)"
+        },
+        {
+          "id": "trial-by-tire",
+          "name": "Trial by Tire"
+        },
+        {
+          "id": "quit-your-job-sell-your-house",
+          "name": "Quit Your Job, Sell Your House"
+        },
+        {
+          "id": "audacity-stunts",
+          "name": "AudaCity Stunts"
+        },
+        {
+          "id": "catching-a-whale",
+          "name": "Catching a Whale"
+        },
+        {
+          "id": "the-audacity",
+          "name": "The Audacity (Launch Party)"
         }
       ]
     },
@@ -112,17 +643,300 @@
       "name": "Chapter 4",
       "missions": [
         {
+          "id": "ocean-beach",
+          "name": "Ocean Beach"
+        },
+        {
+          "id": "another-life",
+          "name": "Another Life"
+        },
+        {
+          "id": "pool-day",
+          "name": "Pool Day"
+        },
+        {
+          "id": "company-cars",
+          "name": "Company Cars (Speak to the Concierge)"
+        },
+        {
+          "id": "lawyer-up",
+          "name": "Lawyer Up (Meet Abe Gonzalez)"
+        },
+        {
+          "id": "heavy-lifting",
+          "name": "Heavy Lifting (Bring Raul the Hard Drive)"
+        },
+        {
+          "id": "party-hard",
+          "name": "Party Hard (Work Personal Security)"
+        },
+        {
+          "id": "pay-abes-fee",
+          "name": "Pay Abe's Fee"
+        },
+        {
+          "id": "photo-shoot",
+          "name": "Photo/Shoot (Shoot a Promo)"
+        },
+        {
+          "id": "vcia-making-gainz",
+          "name": "VCIA Takedown: Making Gainz",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-blood-sweat-and-gear",
+          "name": "VCIA Takedown: Blood Sweat and Gear",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-too-much-baggage",
+          "name": "VCIA Takedown: Too Much Baggage",
+          "who": "Jason"
+        },
+        {
+          "id": "watch-it",
+          "name": "Watch It (Meet Dre'Quan)",
+          "who": "Jason"
+        },
+        {
+          "id": "vcia-amateur-hour",
+          "name": "VCIA Takedown: Amateur Hour",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-call-nate",
+          "name": "VCIA Takedown: Call Nate",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-cash-injections",
+          "name": "VCIA Takedown: Cash Injections",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-dirty-work",
+          "name": "VCIA Takedown: Dirty Work"
+        },
+        {
+          "id": "vcia-nate-will-be-in-touch",
+          "name": "VCIA Takedown: Nate Will Be in Touch"
+        },
+        {
+          "id": "adventures-in-babysitting",
+          "name": "Adventures in Babysitting",
+          "who": "Jason"
+        },
+        {
+          "id": "rafas-kidnapping",
+          "name": "Rafa's Kidnapping",
+          "who": "Jason"
+        },
+        {
+          "id": "fresh-evidence",
+          "name": "Fresh Evidence (Meet Dre'Quan)",
+          "who": "Jason"
+        },
+        {
+          "id": "childs-play",
+          "name": "Child's Play (Rescue Rafa)"
+        },
+        {
+          "id": "vcia-power-play",
+          "name": "VCIA Takedown: Power Play",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-close-surveillance",
+          "name": "VCIA Takedown: Close Surveillance",
+          "who": "Jason"
+        },
+        {
+          "id": "vcia-delivery-method",
+          "name": "VCIA Takedown: Delivery Method",
+          "who": "Jason"
+        },
+        {
+          "id": "vcia-team-building",
+          "name": "VCIA Takedown: Team Building",
+          "who": "Lucia"
+        },
+        {
+          "id": "vcia-fully-catered",
+          "name": "VCIA Takedown: Fully Catered"
+        },
+        {
+          "id": "vcia-heist-plans-in-place",
+          "name": "VCIA Takedown: Heist Plans in Place"
+        },
+        {
+          "id": "headliners",
+          "name": "Headliners (Launch Party)"
+        },
+        {
+          "id": "vcia-takedown",
+          "name": "VCIA Takedown (Airport Heist)",
+          "note": "Manual save first.",
+          "flag": "pnr"
+        },
+        {
+          "id": "tie-up-loose-ends",
+          "name": "Tie Up Loose Ends"
+        },
+        {
+          "id": "call-valentina-back",
+          "name": "Call Valentina Back"
+        },
+        {
+          "id": "sunset",
+          "name": "Sunset (Stop by the Front Desk)"
+        },
+        {
+          "id": "starting-from-zero",
+          "name": "Starting From Zero"
+        }
+      ],
+      "side": [
+        {
+          "id": "its-a-date",
+          "name": "It's A Date!"
+        },
+        {
+          "id": "bad-driver",
+          "name": "Bad Driver! (Find Felipe)"
+        },
+        {
+          "id": "attend-eddie-acostas-party",
+          "name": "Attend Eddie Acosta's Party",
+          "who": "Solo"
+        },
+        {
+          "id": "drequans-gift",
+          "name": "Dre'Quan's Gift"
+        },
+        {
+          "id": "this-is-a-free-call-from",
+          "name": "This is a Free Call From... (Pick up Shayna)",
+          "who": "Lucia",
+          "note": "Timed and missable",
+          "flag": "time"
+        },
+        {
           "id": "wheres-the-money",
-          "name": "That's Where The Money Is...",
-          "flag": "miss",
-          "note": "Wait at the Cafe. Opens 8 large bank vaults ($100k to $205k each). Do it before the Chapter 4 point of no return."
+          "name": "That's Where The Money Is... (Wait at the Cafe)",
+          "note": "Opens 8 large bank vaults ($100k to $205k). Before the Ch 4 point of no return.",
+          "flag": "miss"
+        },
+        {
+          "id": "the-last-mile-passing-the-torch",
+          "name": "The Last Mile: Passing the Torch (Pilot Pete)",
+          "who": "Jason"
+        },
+        {
+          "id": "the-last-mile-backseat-pilot",
+          "name": "The Last Mile: Backseat Pilot",
+          "who": "Jason"
+        },
+        {
+          "id": "petes-deliveries-southpoint-airfield",
+          "name": "Pete's Deliveries: Southpoint Airfield",
+          "who": "Jason"
+        },
+        {
+          "id": "petes-deliveries-avery-allen-co",
+          "name": "Pete's Deliveries: Avery Allen & Co.",
+          "who": "Jason"
+        },
+        {
+          "id": "deliver-packages",
+          "name": "Deliver Packages (Pilot Pete)",
+          "who": "Jason"
         }
       ]
     },
     {
       "id": "ch5",
       "name": "Chapter 5",
-      "missions": []
+      "missions": [
+        {
+          "id": "bird-in-the-hand",
+          "name": "Bird in the Hand"
+        },
+        {
+          "id": "taking-liberties",
+          "name": "Taking Liberties"
+        },
+        {
+          "id": "doggie-bag",
+          "name": "Doggie Bag (Meet Vinny)"
+        },
+        {
+          "id": "vc-baby",
+          "name": "VC Baby (Talk to Mattia)"
+        },
+        {
+          "id": "operation-savage-glory",
+          "name": "Operation Savage Glory"
+        },
+        {
+          "id": "honest-abe",
+          "name": "Honest Abe"
+        },
+        {
+          "id": "unfinished-business",
+          "name": "Unfinished Business"
+        },
+        {
+          "id": "pay-abes-fee-ch5",
+          "name": "Pay Abe's Fee (again)"
+        },
+        {
+          "id": "protective-custody",
+          "name": "Protective Custody (Meet with Abe)"
+        },
+        {
+          "id": "the-end-of-the-road",
+          "name": "The End of the Road",
+          "note": "Final mission. Make a rolling manual save first.",
+          "flag": "pnr"
+        }
+      ],
+      "side": [
+        {
+          "id": "the-final-flush",
+          "name": "The Final Flush (Dr. Merle)",
+          "note": "Any chapter"
+        },
+        {
+          "id": "retest-freddies-defenses",
+          "name": "Retest Freddie's Defenses",
+          "note": "Any chapter"
+        },
+        {
+          "id": "bring-out-the-chimp",
+          "name": "Bring Out the Chimp (Dodos Rising)",
+          "note": "Any chapter"
+        },
+        {
+          "id": "sisters-of-the-sea",
+          "name": "Sisters of the Sea (Dodos Rising)",
+          "note": "Any chapter"
+        },
+        {
+          "id": "twin-flames",
+          "name": "Twin Flames (Dodos Rising)",
+          "note": "Any chapter"
+        },
+        {
+          "id": "dodo-rise",
+          "name": "Dodo Rise (Dodos Rising)",
+          "note": "Any chapter"
+        },
+        {
+          "id": "scarlet-sun",
+          "name": "Scarlet Sun (Scarlet)",
+          "note": "Any chapter"
+        }
+      ]
     }
   ],
   "missables": [
@@ -144,6 +958,11 @@
           "id": "family-savings-5k",
           "name": "Keep $5k in family savings",
           "where": "Everything else resets"
+        },
+        {
+          "id": "jason-house-mags",
+          "name": "Ashes of Glory, Lethal By Design, Body Copy (mags)",
+          "where": "Only in Jason's house during Chapter 1"
         }
       ]
     },
@@ -216,6 +1035,18 @@
       ]
     },
     {
+      "id": "chapter-4",
+      "when": "Chapter 4, act fast",
+      "items": [
+        {
+          "id": "shayna-call-miss",
+          "name": "This is a Free Call From... (pick up Shayna)",
+          "where": "Lucia only. Timed.",
+          "flag": "time"
+        }
+      ]
+    },
+    {
       "id": "before-ch4-end",
       "when": "Before the Ch 4 point of no return",
       "items": [
@@ -256,54 +1087,134 @@
       "text": "When it shows up in Chapter 3, do it right away.",
       "until": "race-against-yago",
       "after": "checking-out"
+    },
+    {
+      "id": "alert-shayna",
+      "level": "bad",
+      "title": "Shayna's call is timed",
+      "text": "In Chapter 4, pick up Shayna as Lucia as soon as the call comes in.",
+      "until": "this-is-a-free-call-from",
+      "after": "cartel-heist"
+    },
+    {
+      "id": "alert-vaults",
+      "level": "warn",
+      "title": "8 bank vaults before the end of Chapter 4",
+      "text": "Wait at the Cafe for That's Where The Money Is... before the VCIA Takedown.",
+      "until": "wheres-the-money",
+      "after": "cartel-heist"
     }
   ],
   "collectibles": [
     {
-      "id": "shipwrecks",
-      "name": "Kenton shipwrecks",
-      "total": 7,
-      "note": "Known: Noche, Ética Laxa, Urca de Cinco Torres, Lujuriosa, Urca de Santa Sierra"
+      "id": "cards",
+      "name": "Cards",
+      "total": 480,
+      "need": "15 of 18 sets",
+      "reward": "3 full sets: Don't Touch My Deck trophy. All 24 Vice City Flamingos cards: Bubblegum filter.",
+      "note": "Selling cards at a pawn shop still counts. 2 Maravilla cards at the Starlet Motel are gone after Checking Out."
     },
     {
-      "id": "meditations",
-      "name": "Meditations",
-      "total": 18
+      "id": "flamingos",
+      "name": "Cocaine flamingos",
+      "total": 125,
+      "need": 100,
+      "reward": "50 destroyed: Inflatable Flamingo cheat. Sell the cocaine to a fence."
     },
     {
-      "id": "animals",
-      "name": "Animals (WAiNK)",
-      "total": 255
+      "id": "scans",
+      "name": "WAiNK location scans",
+      "total": 108,
+      "need": 100,
+      "reward": "100 scans: You WAiNKer! trophy. All space debris: Powdered Sugar filter.",
+      "note": "Landmarks, curiosities, sculptures, Peewees billboards, No Flusher tags"
+    },
+    {
+      "id": "styles",
+      "name": "Styles (tattoo mags + watches)",
+      "total": 79,
+      "need": 70,
+      "reward": "10 watches: Move Time Forward cheat. 20 watches: Pause Time of Day cheat.",
+      "note": "45 magazine tattoo styles plus 34 luxury watches"
     },
     {
       "id": "mags",
       "name": "Mags, books & comics",
-      "total": 34
+      "total": 34,
+      "need": 30,
+      "note": "27 titles plus 7 Book Swaps"
     },
     {
-      "id": "hoops",
-      "name": "Hoops",
-      "total": 100
+      "id": "meditations",
+      "name": "Meditations",
+      "total": 18,
+      "need": 15,
+      "reward": "50 meditations: Fast Forward filter. Every spot: Positive Mental Attitude trophy.",
+      "note": "10 spots. Mount Kalaga summit opens last."
     },
     {
-      "id": "cards",
-      "name": "Cards",
-      "total": 480
-    },
-    {
-      "id": "flamingos",
-      "name": "Flamingos",
-      "total": 125
+      "id": "playlists",
+      "name": "Playlist posters",
+      "total": 2,
+      "need": 2,
+      "note": "The Sniper of La Perle (4 posters) and The Vault Radio"
     },
     {
       "id": "stunts",
-      "name": "Stunt jumps",
-      "total": 397
+      "name": "Stunts",
+      "total": 397,
+      "need": 300,
+      "reward": "250: Cunning Stunts trophy. 50 stunt jumps: Unlimited Nitrous cheat.",
+      "note": "130 jumps, 202 under the bridge, 40 knife flights, 25 BASE jumps"
+    },
+    {
+      "id": "underwater",
+      "name": "Underwater discoveries",
+      "total": 33,
+      "need": 33,
+      "reward": "This Was No Boat Accident trophy (reported)",
+      "note": "Sell treasure to Kenton"
+    },
+    {
+      "id": "shipwrecks",
+      "name": "Kenton treasure sets",
+      "total": 7,
+      "need": 5,
+      "note": "Noche, Ética Laxa, Cinco Torres, Lujuriosa, Santa Sierra, Belpoint Strait, Bobcat"
+    },
+    {
+      "id": "hoops",
+      "name": "Basketball hoops",
+      "total": 100,
+      "need": 90
+    },
+    {
+      "id": "animals",
+      "name": "Animals (WAiNK)",
+      "total": 255,
+      "need": 100,
+      "note": "Each dog and cat breed counts. Fish count when caught."
+    },
+    {
+      "id": "target-decks",
+      "name": "Bret's target decks",
+      "total": 15,
+      "need": 15,
+      "note": "Jason only"
     },
     {
       "id": "vehicles",
       "name": "WAiNK vehicles",
-      "total": 277
+      "total": 277,
+      "need": 200,
+      "reward": "100: Whip It Good trophy",
+      "note": "Standouts don't count"
+    },
+    {
+      "id": "weapons",
+      "name": "Weapons",
+      "total": 66,
+      "need": 50
     },
     {
       "id": "stickups",
@@ -321,16 +1232,6 @@
       "total": 80
     },
     {
-      "id": "styles",
-      "name": "Styles",
-      "total": 79
-    },
-    {
-      "id": "weapons",
-      "name": "Weapons",
-      "total": 66
-    },
-    {
       "id": "races",
       "name": "Races",
       "total": 40
@@ -341,9 +1242,19 @@
       "total": 13
     },
     {
-      "id": "underwater",
-      "name": "Underwater discoveries",
-      "total": 33
+      "id": "street-art",
+      "name": "AHOL street art",
+      "total": 112,
+      "need": 0,
+      "note": "Not needed for 100%"
+    },
+    {
+      "id": "murals",
+      "name": "1010 murals",
+      "total": 5,
+      "need": 0,
+      "reward": "All 5: 1010 Cheetah car",
+      "note": "Not needed for 100%"
     }
   ],
   "pinTypes": {
@@ -442,24 +1353,89 @@
       "reward": "Unlocks the in-game 100% checklist (Progress > Stats)"
     },
     {
-      "id": "all-meditations",
-      "name": "All 18 meditations",
-      "reward": "To be confirmed"
+      "id": "r-deck",
+      "name": "3 full card sets",
+      "reward": "Don't Touch My Deck trophy"
     },
     {
-      "id": "all-shipwrecks",
-      "name": "All 7 Kenton shipwrecks",
-      "reward": "To be confirmed"
+      "id": "r-bubblegum",
+      "name": "All 24 Vice City Flamingos cards",
+      "reward": "Bubblegum screen filter"
     },
     {
-      "id": "all-animals",
-      "name": "All 255 animals",
-      "reward": "To be confirmed"
+      "id": "r-pixel",
+      "name": "Sell $250k of collectibles",
+      "reward": "Pixel Art filter (one source)"
+    },
+    {
+      "id": "r-inflatable",
+      "name": "Destroy 50 cocaine flamingos",
+      "reward": "Inflatable Flamingo vehicle cheat"
+    },
+    {
+      "id": "r-wainker",
+      "name": "100 WAiNK location scans",
+      "reward": "You WAiNKer! trophy"
+    },
+    {
+      "id": "r-powdered",
+      "name": "Scan all space debris",
+      "reward": "Powdered Sugar filter"
+    },
+    {
+      "id": "r-peewees",
+      "name": "Solve the 4 Peewees billboard clues",
+      "reward": "Cap and T-shirt from the Peewees manager in Belville"
+    },
+    {
+      "id": "r-time-fwd",
+      "name": "10 luxury watches",
+      "reward": "Move Time Forward cheat"
+    },
+    {
+      "id": "r-time-pause",
+      "name": "20 luxury watches",
+      "reward": "Pause Time of Day cheat"
+    },
+    {
+      "id": "r-pma",
+      "name": "Meditate at every spot",
+      "reward": "Positive Mental Attitude trophy"
+    },
+    {
+      "id": "r-fastfwd",
+      "name": "50 meditations",
+      "reward": "Fast Forward filter"
+    },
+    {
+      "id": "r-stunts",
+      "name": "250 stunts",
+      "reward": "Cunning Stunts trophy"
+    },
+    {
+      "id": "r-nitrous",
+      "name": "50 stunt jumps",
+      "reward": "Unlimited Nitrous cheat"
+    },
+    {
+      "id": "r-whip",
+      "name": "100 WAiNK vehicles",
+      "reward": "Whip It Good trophy"
+    },
+    {
+      "id": "r-boat",
+      "name": "All 33 underwater discoveries",
+      "reward": "This Was No Boat Accident trophy (reported)"
+    },
+    {
+      "id": "r-cheetah",
+      "name": "All 5 1010 murals",
+      "reward": "1010 Cheetah car"
     },
     {
       "id": "true-100",
       "name": "True 100%",
-      "reward": "Everything here plus every optional and stranger mission"
+      "reward": "Every set maxed plus every optional and stranger mission"
     }
   ]
 }
