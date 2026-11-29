@@ -6,3 +6,4 @@
 - Never copy GTABASE (or other sites') map tiles or pin data. Map and pins are our own.
 - The site is password-locked (StatiCrypt). Never put the password anywhere in the repo.
 - Run `python -m unittest discover -s tests` before pushing.
+- Goal: the most comprehensive GTA VI 100% tracker there is. When you add data from a guide that isn't already in `sources` in `data/catalog.json`, add it there (group, "Site: page title", exact https URL you read, what it was used for). The site's Sources tab shows this list.

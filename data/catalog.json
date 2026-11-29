@@ -2532,5 +2532,152 @@
         }
       ]
     }
-  ]
+  ],
+  "sources": [
+    {
+      "group": "Missions",
+      "name": "PowerPyx: full walkthrough, all missions",
+      "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+      "for": "Mission list and order for every chapter"
+    },
+    {
+      "group": "Missions",
+      "name": "PowerPyx: 100% completion checklist",
+      "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+      "for": "What counts toward 100%, trophies"
+    },
+    {
+      "group": "Missions",
+      "name": "GTA Base: 100% completion guide",
+      "url": "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+      "for": "Cross-check of missions, activities and 100% list"
+    },
+    {
+      "group": "Missions",
+      "name": "GTA Base: side missions",
+      "url": "https://gtabase.com/gta-6/side-missions",
+      "for": "Side jobs and unlock points"
+    },
+    {
+      "group": "Missions",
+      "name": "GTA Base: strangers missions",
+      "url": "https://www.gtabase.com/gta-6/strangers-missions/",
+      "for": "Strangers and Freaks list"
+    },
+    {
+      "group": "Missions",
+      "name": "MetaForge: walkthrough, all missions",
+      "url": "https://metaforge.app/gta-6/gta-6-walkthrough-all-missions",
+      "for": "Mission names and chapter cross-check"
+    },
+    {
+      "group": "Missions",
+      "name": "KeenGamer: story missions in order",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/",
+      "for": "Mission order cross-check"
+    },
+    {
+      "group": "Missions",
+      "name": "eGamers: every story mission in order",
+      "url": "https://egamers.io/every-gta-6-story-mission-in-order-the-full-chapter-by-chapter-list/",
+      "for": "Mission order cross-check"
+    },
+    {
+      "group": "Missions",
+      "name": "GTA Culture: Don Gone",
+      "url": "https://gtaculture.com/missions/gta-6-don-gone-mission",
+      "for": "Don Gone items"
+    },
+    {
+      "group": "Missables",
+      "name": "TheGamesWiki: missable content and points of no return",
+      "url": "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return",
+      "for": "Missables and chapter cutoffs"
+    },
+    {
+      "group": "Missables",
+      "name": "OutputLag: missables",
+      "url": "https://outputlag.com/guides/gta-6-missables/",
+      "for": "Missables cross-check"
+    },
+    {
+      "group": "Missables",
+      "name": "Skycoach: all missables",
+      "url": "https://skycoach.gg/blog/gta-6/articles/all-missables",
+      "for": "Missables cross-check"
+    },
+    {
+      "group": "Collectibles",
+      "name": "GTADB: collectibles guide",
+      "url": "https://gtadb.net/articles/gta-6-collectibles-guide/",
+      "for": "Collectible categories and totals"
+    },
+    {
+      "group": "Collectibles",
+      "name": "OpenLeonida: collectibles guide",
+      "url": "https://openleonida.com/guides/gta-vi-collectibles-guide/",
+      "for": "Collectible totals and rewards"
+    },
+    {
+      "group": "Collectibles",
+      "name": "Mission Passed Guides: collectibles map",
+      "url": "https://missionpassedguides.com/map/gta-6-collectibles/",
+      "for": "Collectible totals"
+    },
+    {
+      "group": "Collectibles",
+      "name": "The Tab: every collectible",
+      "url": "https://thetab.com/2026/11/26/a-full-list-of-every-collectable-in-gta-6-from-street-art-to-cards-and-meditations",
+      "for": "Collectible list cross-check"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "BoostBase: tattoo shops",
+      "url": "https://www.boostbasegg.com/gta-6/guides/tattoo-shops",
+      "for": "Tattoo parlor locations"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "GTA Playbook: tattoos and piercings",
+      "url": "https://gtaplaybook.com/gta6/guides/tattoos-and-piercings/",
+      "for": "Notable tattoos"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "MeowDB: tattoos",
+      "url": "https://meowdb.com/gta6/tattoos",
+      "for": "Tattoo list cross-check"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "Leonida Interactive: clothing stores",
+      "url": "https://leonidainteractive.com/wiki/locations/gta-6-clothing-stores/",
+      "for": "Clothing stores and tiers"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "TheClick: clothing store locations",
+      "url": "https://www.theclick.gg/gta-6-clothing-store-locations/",
+      "for": "Clothing store cross-check"
+    },
+    {
+      "group": "Tattoos & Clothes",
+      "name": "Sportskeeda: all outfits and locations",
+      "url": "https://www.sportskeeda.com/esports/all-gta-6-outfits-locations",
+      "for": "Special clothing"
+    },
+    {
+      "group": "Progress",
+      "name": "Gameta: progress menu",
+      "url": "https://gameta.gg/gta6/guides/progress-menu/",
+      "for": "How the in-game Progress screen works"
+    },
+    {
+      "group": "Progress",
+      "name": "GTA 6 Roadmap: tracking progress",
+      "url": "https://gta6roadmap.com/gta-6-guides/gta-6-beginner-guide/how-to-track-gta-6-progress/",
+      "for": "Why progress can't sync automatically"
+    }
+  ],
+  "sourcesNote": "Map and pins are our own drawing. Nothing is copied from GTA Base or other sites' maps. Where guides disagree, the tracker goes with the majority and adds a note."
 }

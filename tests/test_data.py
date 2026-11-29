@@ -41,6 +41,12 @@ class CatalogTests(unittest.TestCase):
 
 
 class ProgressTests(unittest.TestCase):
+    def test_sources_are_links(self):
+        self.assertTrue(CAT.get("sources"))
+        for s in CAT["sources"]:
+            self.assertTrue(s["url"].startswith("https://"), s["name"])
+            self.assertTrue(s["name"] and s["group"] and s["for"])
+
     def test_done_ids_exist(self):
         mine = {p["id"] for p in PROG.get("pins", [])}
         unknown = set(PROG["done"]) - set(checkable_ids()) - mine
