@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex">
 <title>Leonida 100% Tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
 <style>
 /* Field-notebook app. Sticky top bar + tabs, one column of panels. Dark by choice. */
@@ -81,7 +83,11 @@ details.side summary h3{display:inline-flex;gap:10px;align-items:center;margin:0
 .chhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
 .toggle{background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:500 13px var(--body);cursor:pointer}
 .mapbox{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b2a36}
-.mapbox svg{display:block;width:100%;height:auto}
+#lmap{height:min(70vh,560px);background:#0b2a36}
+.leaflet-container{background:#0b2a36;font-family:var(--body)}
+.search{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--fg);padding:9px 10px;font:14px var(--body);flex:1;min-width:180px}
+.pinrow{background:none;border:0;color:inherit;font:inherit;width:100%;text-align:left}
+.pop{z-index:1000}
 .filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .filters label{display:flex;align-items:center;gap:6px;font-size:13px;background:var(--panel2);padding:5px 10px;border-radius:999px;cursor:pointer}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
@@ -257,21 +263,19 @@ const views = {
  },
  coll(){ return `<section class="panel"><h3>Tap + or − as you find things</h3>${collGrid(true)}</section>` },
  map(){
-  const types = Object.keys(C.pinTypes), on = ui.mapOn || types;
-  const shown = C.pins.filter(p => on.includes(p.type) && !(ui.hideFound && isDone(p.id)));
-  return `<section class="panel"><div class="filters">${types.map(k=>`<label><input type="checkbox" data-f="${k}"${on.includes(k)?" checked":""}><span class="dot" style="background:${C.pinTypes[k][1]}"></span>${esc(C.pinTypes[k][0])}</label>`).join("")}
+  const types = [...Object.keys(C.pinTypes), "mine"], on = ui.mapOn || types;
+  const name = k => k==="mine" ? "My pins" : C.pinTypes[k][0], color = k => k==="mine" ? "#ffffff" : C.pinTypes[k][1];
+  const all = allPins(), q = (ui.mapQ||"").toLowerCase();
+  const shown = all.filter(p => on.includes(p.type) && !(ui.hideFound && isDone(p.id)) && (!q || (p.name+" "+p.area).toLowerCase().includes(q)));
+  MAPPINS = shown;
+  return `<section class="panel"><div class="filters">${types.map(k=>{ const n = all.filter(p=>p.type===k), f = n.filter(p=>isDone(p.id)).length;
+     return `<label><input type="checkbox" data-f="${k}"${on.includes(k)?" checked":""}><span class="dot" style="background:${color(k)}"></span>${esc(name(k))} <span class="num">${f}/${n.length}</span></label>` }).join("")}
    <label><input type="checkbox" data-f="hidefound"${ui.hideFound?" checked":""}>Hide found</label></div>
-  <div class="mapbox"><svg viewBox="0 0 800 560" role="img" aria-label="Sketch map of Leonida with pins">
-   <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#123b4a" stroke-width="1"/></pattern></defs>
-   <rect width="800" height="560" fill="url(#g)"/>
-   <path d="M360 40 L520 30 L600 90 L640 200 L700 260 L720 380 L680 430 L600 420 L560 360 L470 380 L420 330 L330 350 L280 300 L250 220 L300 140 Z" fill="#1f4a3c" stroke="#2f6a55" stroke-width="2"/>
-   <path d="M600 280 L700 270 L715 380 L660 410 L610 370 Z" fill="#34534f" stroke="#4b7a72"/>
-   <path d="M120 470 q40 -15 70 5 q30 20 60 10 q30 -10 60 -25 q25 -10 50 0" fill="none" stroke="#2f6a55" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 14"/>
-   <g font-family="Archivo Narrow,Arial Narrow,sans-serif" font-size="15" fill="#9fc2b7" letter-spacing="2">
-    <text x="610" y="250">VICE CITY</text><text x="480" y="150">PORT GELLHORN</text><text x="300" y="280">GRASSRIVERS</text><text x="150" y="535">LEONIDA KEYS</text><text x="390" y="95">MT KALAGA</text></g>
-   ${shown.map(p=>`<g class="pin${isDone(p.id)?" found":""}" data-pin="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.name)}"><circle cx="${p.x}" cy="${p.y}" r="12" fill="${C.pinTypes[p.type][1]}"/></g>`).join("")}
-  </svg><div class="pop" id="pop" hidden></div></div>
-  <p class="foot">Rough sketch map for now. Pins get added as you find things or as the nightly update brings them in.</p></section>`;
+   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><input id="mapq" class="search" type="search" placeholder="Search pins" value="${esc(ui.mapQ||"")}" aria-label="Search pins">
+    <button class="btn${ADDING?"":" ghost"}" id="addpin" type="button">${ADDING?"Tap the map to place it…":"+ Add my own pin"}</button></div>
+  <div class="mapbox"><div id="lmap" aria-label="Map of Leonida with pins"></div><div class="pop" id="pop" hidden></div></div>
+  <p class="foot">Pinch or scroll to zoom, drag to move. Tap a pin to mark it found. The map is our own drawing, so spots are close but not exact.</p></section>
+  <section class="panel"><h3>${shown.length} pins shown</h3><div class="list">${shown.map(p=>`<button class="item pinrow" type="button" data-fly="${esc(p.id)}"><span class="dot" style="background:${color(p.type)};margin-top:7px"></span><span class="txt" style="text-align:left"><span class="name"${isDone(p.id)?' style="text-decoration:line-through;color:var(--muted)"':""}>${esc(p.name)}</span><br><span class="meta">${esc(p.area||"")}</span></span></button>`).join("")}</div></section>`;
  },
  money(){
   const m = P.money || {}, fmt = v => v ? "$" + Number(v).toLocaleString("en-US") : "";
@@ -322,6 +326,52 @@ function collGrid(edit){
    ${edit?`<div class="row"><span class="foot">${esc(c.note||"")}</span><span class="step"><button type="button" data-dec="${c.id}" aria-label="One less">−</button><button type="button" data-inc="${c.id}" aria-label="One more">+</button></span></div>`:""}</div>` }).join("")}</div>`;
 }
 
+// ---------- Map (Leaflet over our own drawing; 800x560 grid, y down) ----------
+let LMAP = null, MAPPINS = [], ADDING = false;
+const allPins = () => [...C.pins, ...((P.pins)||[]).map(p=>Object.assign({type:"mine"}, p))];
+const pinColor = p => p.type==="mine" ? "#ffffff" : (C.pinTypes[p.type]||["","#ccc"])[1];
+const MAP_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+ <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#123b4a" stroke-width="1"/></pattern></defs>
+ <rect width="800" height="560" fill="#0b2a36"/><rect width="800" height="560" fill="url(#g)"/>
+ <path d="M360 40 L520 30 L600 90 L640 200 L700 260 L720 380 L680 430 L600 420 L560 360 L470 380 L420 330 L330 350 L280 300 L250 220 L300 140 Z" fill="#1f4a3c" stroke="#2f6a55" stroke-width="2"/>
+ <path d="M280 300 L330 350 L420 330 L470 380 L420 400 L330 395 L270 350 Z" fill="#1c4236" stroke="#2f6a55" stroke-dasharray="4 4"/>
+ <path d="M600 280 L700 270 L715 380 L660 410 L610 370 Z" fill="#34534f" stroke="#4b7a72"/>
+ <path d="M700 300 L725 295 L735 390 L718 400 Z" fill="#3c5d58" stroke="#4b7a72"/>
+ <path d="M120 470 q40 -15 70 5 q30 20 60 10 q30 -10 60 -25 q25 -10 50 0" fill="none" stroke="#2f6a55" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 14"/>
+ <circle cx="430" cy="95" r="26" fill="#2a5a48" stroke="#3d7a62"/>
+ <g font-family="Archivo Narrow,Arial Narrow,sans-serif" font-size="14" fill="#9fc2b7" letter-spacing="2">
+  <text x="612" y="262">VICE CITY</text><text x="702" y="290" font-size="10">VICE BEACH</text><text x="470" y="140">PORT GELLHORN</text><text x="300" y="285">GRASSRIVERS</text>
+  <text x="140" y="520">LEONIDA KEYS</text><text x="392" y="60">MT KALAGA</text><text x="420" y="225">AMBROSIA</text><text x="340" y="380" font-size="10">SWAMPS</text></g></svg>`;
+function drawMap(){
+  if (!window.L) { document.getElementById("lmap").innerHTML = '<p class="foot" style="padding:16px">The map library didn\'t load. Check your connection and refresh.</p>'; return }
+  if (LMAP) { LMAP.remove(); LMAP = null }
+  const b = [[0,0],[560,800]];
+  LMAP = L.map("lmap", { crs: L.CRS.Simple, minZoom: -1, maxZoom: 3, zoomSnap: 0.25, attributionControl: false, maxBounds: [[-80,-80],[640,880]] });
+  L.imageOverlay("data:image/svg+xml;charset=utf-8," + encodeURIComponent(MAP_SVG), b).addTo(LMAP);
+  if (ui.mapView) LMAP.setView(ui.mapView.c, ui.mapView.z); else LMAP.fitBounds(b);
+  LMAP.on("moveend", () => { const c = LMAP.getCenter(); ui.mapView = { c:[c.lat,c.lng], z: LMAP.getZoom() }; saveUi() });
+  MAPPINS.forEach(p => L.circleMarker([560-p.y, p.x], { radius: 9, color: "#0b2a36", weight: 2, fillColor: pinColor(p), fillOpacity: isDone(p.id) ? .35 : 1 })
+    .addTo(LMAP).on("click", e => { L.DomEvent.stopPropagation(e); openPin(p) }));
+  LMAP.on("click", e => { if (!ADDING) return; newPinForm(Math.round(e.latlng.lng), Math.round(560 - e.latlng.lat)) });
+}
+function openPin(p){
+  const pop = document.getElementById("pop"), d = isDone(p.id);
+  pop.innerHTML = `<span class="dot" style="background:${pinColor(p)}"></span><div class="txt"><b>${esc(p.name)}</b><br><span class="foot">${esc(p.area||"")}</span></div><button class="btn${d?" ghost":""}" id="mark" type="button">${d?"Mark not found":"Mark found"}</button>${p.type==="mine"?'<button class="btn ghost" id="delpin" type="button">Delete pin</button>':""}<button class="btn ghost" id="close" type="button">Close</button>`;
+  pop.hidden = false;
+  document.getElementById("mark").onclick = () => { setDone(p.id, !d); render() };
+  document.getElementById("close").onclick = () => { pop.hidden = true };
+  const dp = document.getElementById("delpin"); if (dp) dp.onclick = () => { P.pins = (P.pins||[]).filter(x=>x.id!==p.id); setDone(p.id, false); render() };
+}
+function newPinForm(x, y){
+  const pop = document.getElementById("pop");
+  pop.innerHTML = `<div class="txt" style="display:grid;gap:6px"><input id="pn" class="search" placeholder="What's here? (e.g. Card: Vice City Flamingos #3)" aria-label="Pin name"><input id="pa" class="search" placeholder="Area or note (optional)" aria-label="Pin note"></div><button class="btn" id="savepin" type="button">Save pin</button><button class="btn ghost" id="close" type="button">Cancel</button>`;
+  pop.hidden = false; document.getElementById("pn").focus();
+  document.getElementById("close").onclick = () => { pop.hidden = true; ADDING = false; render() };
+  document.getElementById("savepin").onclick = () => { const n = document.getElementById("pn").value.trim(); if (!n) return;
+    P.pins = P.pins || []; P.pins.push({ id: "my-" + Date.now().toString(36), x, y, name: n, area: document.getElementById("pa").value.trim() });
+    ADDING = false; changed(); render() };
+}
+
 let cur = "home";
 const app = document.getElementById("app");
 function render(){ app.innerHTML = views[cur](); bind(); status() }
@@ -339,12 +389,10 @@ function bind(){
   if (el.dataset.f === "hidefound") ui.hideFound = el.checked;
   else ui.mapOn = [...app.querySelectorAll("input[data-f]:checked")].map(x=>x.dataset.f).filter(x=>x!=="hidefound");
   saveUi(); render() });
- app.querySelectorAll("[data-pin]").forEach(g => { const open = () => { const p = C.pins.find(x=>x.id===g.dataset.pin), pop = document.getElementById("pop"), d = isDone(p.id);
-  pop.innerHTML = `<span class="dot" style="background:${C.pinTypes[p.type][1]}"></span><div class="txt"><b>${esc(p.name)}</b><br><span class="foot">${esc(p.area)}</span></div><button class="btn${d?" ghost":""}" id="mark" type="button">${d?"Mark not found":"Mark found"}</button><button class="btn ghost" id="close" type="button">Close</button>`;
-  pop.hidden = false;
-  document.getElementById("mark").onclick = () => { setDone(p.id, !d); render() };
-  document.getElementById("close").onclick = () => { pop.hidden = true } };
-  g.onclick = open; g.onkeydown = e => { if (e.key==="Enter") open() } });
+ const mq = document.getElementById("mapq"); if (mq) mq.onchange = () => { ui.mapQ = mq.value.trim(); saveUi(); render() };
+ const ap = document.getElementById("addpin"); if (ap) ap.onclick = () => { ADDING = !ADDING; render() };
+ app.querySelectorAll("[data-fly]").forEach(b => b.onclick = () => { const p = MAPPINS.find(x=>x.id===b.dataset.fly); if (LMAP && p) { LMAP.setView([560-p.y, p.x], 2); openPin(p); window.scrollTo({top:0,behavior:"smooth"}) } });
+ if (document.getElementById("lmap")) drawMap();
  const st = document.getElementById("savetok"); if (st) st.onclick = () => { const v = document.getElementById("tok").value.trim(); if (v) { store.set("gta.token", v); syncState = "local"; pull().then(render); render() } };
  const dt = document.getElementById("deltok"); if (dt) dt.onclick = () => { store.del("gta.token"); render() };
 }
