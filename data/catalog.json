@@ -41,7 +41,8 @@
         },
         {
           "id": "hey-arnold",
-          "name": "Hey Arnold! (Meet Brian)"
+          "name": "Hey Arnold! (Meet Brian)",
+          "note": "Kill or spare Arnold is permanent."
         },
         {
           "id": "island-dreams",
@@ -89,7 +90,8 @@
         },
         {
           "id": "swamped",
-          "name": "Swamped (Meet Brian)"
+          "name": "Swamped (Meet Brian)",
+          "note": "Brian's retirement choice at the end: speak up or it hurts Lucia's mood."
         },
         {
           "id": "don-gone",
@@ -170,7 +172,8 @@
         },
         {
           "id": "maritime-dispute",
-          "name": "Maritime Dispute (Stop by Kenton's Shop)"
+          "name": "Maritime Disputes (Stop by Kenton's Shop)",
+          "note": "GTA Base lists this in Ch 3"
         },
         {
           "id": "catch-a-bigger-fish",
@@ -187,8 +190,14 @@
         },
         {
           "id": "advanced-skunk-apeonomics",
-          "name": "Advanced Skunk Apeonomics (Kirk)",
+          "name": "Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics)",
           "note": "Night only"
+        },
+        {
+          "id": "ring-the-bell",
+          "name": "Ring the Bell! (Cal)",
+          "note": "Only offered at the start of Swamped. Unlocks the Rusty Anchor tee and cap.",
+          "flag": "miss"
         }
       ]
     },
@@ -214,7 +223,7 @@
         },
         {
           "id": "girls-trip",
-          "name": "Girl's Trip (Find Painkillers)"
+          "name": "Girls' Trip (Find Painkillers)"
         },
         {
           "id": "moses",
@@ -230,7 +239,7 @@
         },
         {
           "id": "painkiller-supplier",
-          "name": "Painkiller Supplier"
+          "name": "Got Pills? (Painkiller Supplier)"
         },
         {
           "id": "ambulance-chaser",
@@ -329,7 +338,9 @@
         },
         {
           "id": "missing-person",
-          "name": "Missing Person (Alvan)"
+          "name": "Missing Persons (Alvan)",
+          "note": "Finish before Checking Out. Starting it in Ch 3 can soft-lock it.",
+          "flag": "miss"
         },
         {
           "id": "steal-vehicles-for-moses",
@@ -345,11 +356,38 @@
         },
         {
           "id": "the-impaler",
-          "name": "The Impaler (Billy)"
+          "name": "The Impaler (Billy)",
+          "note": "GTA Base lists this in Ch 3"
         },
         {
           "id": "hometown-heroes",
-          "name": "Hometown Heroes (Billy)"
+          "name": "Hometown Heroes (Billy)",
+          "note": "GTA Base lists this in Ch 3"
+        },
+        {
+          "id": "capri-cops",
+          "name": "Capri Cops (By Invitation Only)",
+          "note": "Opens after Coffee Break. Grab the CPD Moreland 850 shotgun during it."
+        },
+        {
+          "id": "ufo-abduction",
+          "name": "UFO Abduction",
+          "note": "Secret (GTA Base)"
+        },
+        {
+          "id": "defeat-satan",
+          "name": "Defeat Satan",
+          "note": "Secret (GTA Base)"
+        },
+        {
+          "id": "manhunt-hyde-island",
+          "name": "Manhunt (Hyde Island)",
+          "note": "Secret (GTA Base)"
+        },
+        {
+          "id": "mushroom-trip",
+          "name": "Mushroom Trip (Obstacle Course)",
+          "note": "Secret (GTA Base)"
         }
       ]
     },
@@ -527,7 +565,8 @@
         },
         {
           "id": "buddy",
-          "name": "Buddy? (Check on Kyle)"
+          "name": "Buddy? (Check on Kyle)",
+          "note": "GTA Base lists this in Ch 2"
         },
         {
           "id": "mall-rats",
@@ -635,6 +674,27 @@
         {
           "id": "the-audacity",
           "name": "The Audacity (Launch Party)"
+        },
+        {
+          "id": "president-russos-bunkers",
+          "name": "President Russo's Bunkers",
+          "note": "Secret (GTA Base)"
+        },
+        {
+          "id": "project-rumba",
+          "name": "Project Rumba (Brainwashing)",
+          "note": "Secret (GTA Base)"
+        },
+        {
+          "id": "no-paws-clause",
+          "name": "No Paws Clause",
+          "note": "GTA Base"
+        },
+        {
+          "id": "boobie-laptop",
+          "name": "Boobie's laptop puzzle",
+          "note": "Apartment 201, Bayside. Rewards Del Rio Boulevard Garage and Vanessa's Growler. Gone after Ocean Beach.",
+          "flag": "miss"
         }
       ]
     },
@@ -644,7 +704,9 @@
       "missions": [
         {
           "id": "ocean-beach",
-          "name": "Ocean Beach"
+          "name": "Ocean Beach",
+          "flag": "pnr",
+          "note": "Leaving the Bayside apartment. Boobie's laptop and Bayside mags are gone after this."
         },
         {
           "id": "another-life",
@@ -788,7 +850,9 @@
         },
         {
           "id": "sunset",
-          "name": "Sunset (Stop by the Front Desk)"
+          "name": "Sunset (Stop by the Front Desk)",
+          "flag": "pnr",
+          "note": "Starts Ch 5 with a 5-star wanted level and no free roam until Operation Savage Glory. You lose the Y Hotel suite."
         },
         {
           "id": "starting-from-zero",
@@ -802,7 +866,9 @@
         },
         {
           "id": "bad-driver",
-          "name": "Bad Driver! (Find Felipe)"
+          "name": "Bad Driver! (Find Felipe)",
+          "note": "Timed. Andrea's tip comes before Party Hard; may close when Power Play starts.",
+          "flag": "time"
         },
         {
           "id": "attend-eddie-acostas-party",
@@ -817,7 +883,7 @@
           "id": "this-is-a-free-call-from",
           "name": "This is a Free Call From... (Pick up Shayna)",
           "who": "Lucia",
-          "note": "Timed and missable",
+          "note": "Timed. Call comes after Child's Play. GTA Base lists it in Ch 3.",
           "flag": "time"
         },
         {
@@ -891,7 +957,9 @@
         },
         {
           "id": "protective-custody",
-          "name": "Protective Custody (Meet with Abe)"
+          "name": "Protective Custody (Meet with Abe)",
+          "flag": "pnr",
+          "note": "Final point of no return. Rolling manual save first."
         },
         {
           "id": "the-end-of-the-road",
@@ -904,12 +972,12 @@
         {
           "id": "the-final-flush",
           "name": "The Final Flush (Dr. Merle)",
-          "note": "Any chapter"
+          "note": "GTA Base: Ch 1"
         },
         {
           "id": "retest-freddies-defenses",
           "name": "Retest Freddie's Defenses",
-          "note": "Any chapter"
+          "note": "GTA Base: Ch 1"
         },
         {
           "id": "bring-out-the-chimp",
@@ -934,7 +1002,7 @@
         {
           "id": "scarlet-sun",
           "name": "Scarlet Sun (Scarlet)",
-          "note": "Any chapter"
+          "note": "GTA Base: Ch 2"
         }
       ]
     }
@@ -961,8 +1029,78 @@
         },
         {
           "id": "jason-house-mags",
-          "name": "Ashes of Glory, Lethal By Design, Body Copy (mags)",
-          "where": "Only in Jason's house during Chapter 1"
+          "name": "5 house mags (Ashes of Glory, Lethal By Design, Orca, Body Copy, Off the Hook)",
+          "where": "Jason's house: bedroom, dining table, sideboard, rear deck, tool shed"
+        },
+        {
+          "id": "miss-get-shirleys-rum",
+          "name": "Get Shirley's Rum",
+          "where": "Three Sheets Liquor. Closes when Tourist Trap starts."
+        },
+        {
+          "id": "miss-steal-the-scooter",
+          "name": "Steal the Scooter",
+          "where": "Shirley's errand. Closes when Tourist Trap starts."
+        },
+        {
+          "id": "miss-lost-drugs",
+          "name": "Find the Lost Drugs (4 packages)",
+          "where": "Mariana County, after Buck Me. Sell to a fence."
+        },
+        {
+          "id": "miss-ring-the-bell",
+          "name": "Ring the Bell! + Rusty Anchor tee and cap",
+          "where": "Only offered at the start of Swamped"
+        },
+        {
+          "id": "miss-andy-clothes",
+          "name": "Lucia's clothes from Andy",
+          "where": "Call after Feng Shui. Before Coming Home."
+        },
+        {
+          "id": "miss-tomas-necklace",
+          "name": "Custom necklace for Lucia ($475)",
+          "where": "The Siren's Chest, SW Key Lento. Before Coming Home."
+        },
+        {
+          "id": "miss-lucia-sunglasses",
+          "name": "Lucia's sunglasses",
+          "where": "Day Release, yacht middle deck"
+        },
+        {
+          "id": "miss-macizo-cigar",
+          "name": "Macizo cigar",
+          "where": "Pipework, box Mandy throws out"
+        },
+        {
+          "id": "miss-donnie-aviators",
+          "name": "Donnie's aviator sunglasses",
+          "where": "Don Gone, trailer bathroom shelf"
+        },
+        {
+          "id": "miss-donnie-38",
+          "name": "Donnie's H&L .38 Revolver",
+          "where": "Don Gone, his car trunk, before the car is destroyed"
+        },
+        {
+          "id": "miss-donnie-dropoff",
+          "name": "Sell to Donnie's Drop-Off",
+          "where": "Before Clear Skies (Brian's closes after Ch 1)"
+        },
+        {
+          "id": "miss-andy-jacket",
+          "name": "Andy's jacket for Lucia + Tomas photo",
+          "where": "Home Sweet Home escape, by the front door"
+        },
+        {
+          "id": "miss-ue-enduro-kayak",
+          "name": "Dinka Enduro + Crest Kayak (Ultimate)",
+          "where": "Under Jason's house / by the water"
+        },
+        {
+          "id": "miss-ue-ganado",
+          "name": "Ganado Retro Build (Ultimate)",
+          "where": "Coastal Auto Care, Key Lento"
         }
       ]
     },
@@ -1009,12 +1147,37 @@
           "id": "delights-pool",
           "name": "Pool at Delights Cabaret",
           "where": "Port Gellhorn. Not confirmed missable."
+        },
+        {
+          "id": "miss-missing-persons",
+          "name": "Kelly County Missing Persons case",
+          "where": "Posters + warehouse near Moses. Finish before Checking Out or it can soft-lock."
+        },
+        {
+          "id": "miss-capri-shotgun",
+          "name": "CPD Moreland 850 shotgun",
+          "where": "During Capri Cops. Can't get it after."
+        },
+        {
+          "id": "miss-vicki-dance",
+          "name": "Vicki's dance at Delights Cabaret",
+          "where": "Right after Girls' Trip, until Vicki quits"
+        },
+        {
+          "id": "miss-wyman-buggy",
+          "name": "Wyman's Mud Club task + '67 Dominator Buggy (Ultimate)",
+          "where": "Thrillbilly Mud Club, then Paradise Garage"
+        },
+        {
+          "id": "miss-impounded",
+          "name": "Get impounded cars out of Port Gellhorn",
+          "where": "Port Gellhorn turns into a police search area after Ch 2"
         }
       ]
     },
     {
       "id": "chapter-3",
-      "when": "Chapter 3, act fast",
+      "when": "Chapter 3, before Ocean Beach",
       "items": [
         {
           "id": "race-against-yago-miss",
@@ -1031,6 +1194,11 @@
           "id": "mag-two-pricks",
           "name": "Two Pricks in the Bush (mag)",
           "where": "Bayside Apartment, table by the TV"
+        },
+        {
+          "id": "miss-boobie-laptop",
+          "name": "Boobie's laptop puzzle",
+          "where": "Apartment 201, Bayside"
         }
       ]
     },
@@ -1043,6 +1211,12 @@
           "name": "This is a Free Call From... (pick up Shayna)",
           "where": "Lucia only. Timed.",
           "flag": "time"
+        },
+        {
+          "id": "miss-bad-driver",
+          "name": "Bad Driver! (Find Felipe)",
+          "where": "Timed. Before Power Play.",
+          "flag": "time"
         }
       ]
     },
@@ -1054,6 +1228,16 @@
           "id": "wheres-the-money-miss",
           "name": "That's Where The Money Is...",
           "where": "Wait at the Cafe. 8 large bank vaults."
+        },
+        {
+          "id": "miss-three-plate",
+          "name": "Three Plate Club at Ajax Gym",
+          "where": "Before VCIA Takedown"
+        },
+        {
+          "id": "miss-ue-boat",
+          "name": "Ultimate Edition boat",
+          "where": "Washington Beach. Use it during Ch 4 to be safe."
         }
       ]
     }
@@ -1103,6 +1287,29 @@
       "text": "Wait at the Cafe for That's Where The Money Is... before the VCIA Takedown.",
       "until": "wheres-the-money",
       "after": "cartel-heist"
+    },
+    {
+      "id": "alert-missing-persons",
+      "level": "bad",
+      "title": "Finish Missing Persons before Checking Out",
+      "text": "If you start the Kelly County missing persons case in Ch 3, it can soft-lock.",
+      "until": "miss-missing-persons",
+      "after": "behind-on-payments"
+    },
+    {
+      "id": "alert-vicki",
+      "level": "warn",
+      "title": "Vicki's dance at Delights is limited time",
+      "text": "Available after Girls' Trip until Vicki quits.",
+      "until": "miss-vicki-dance",
+      "after": "girls-trip"
+    },
+    {
+      "id": "alert-irredeemable",
+      "level": "warn",
+      "title": "Watch the Criminal Profile",
+      "text": "Irredeemable is permanent for either character. Only an older save undoes it.",
+      "until": "the-end-of-the-road"
     }
   ],
   "collectibles": [
