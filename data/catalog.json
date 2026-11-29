@@ -1305,8 +1305,8 @@
     {
       "id": "alert-missing-persons",
       "level": "bad",
-      "title": "Finish Missing Persons before Checking Out",
-      "text": "If you start the Kelly County missing persons case in Ch 3, it can soft-lock.",
+      "title": "Finish the Kelly County missing persons case",
+      "text": "You scanned the poster in Ch 2, so it's started. Manual save first, then the warehouse east of Moses's garage.",
       "until": "miss-missing-persons",
       "after": "behind-on-payments"
     },
@@ -2773,6 +2773,12 @@
       "for": "Missing persons case steps"
     },
     {
+      "group": "Missions",
+      "name": "VGC: where to find the cut-off tool",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-cut-off-tool/",
+      "for": "SCOOP containers open after Meet the Heders"
+    },
+    {
       "group": "Missables",
       "name": "IGN: all Chapter 1 missables",
       "url": "https://www.ign.com/wikis/gta-6/All_Chapter_1_Missables",
@@ -2880,5 +2886,78 @@
     "story": 50,
     "side": 6,
     "note": "Weights from IGN's official 100% table. Story is 50% of the score and optional missions 6%; every other category is 1-3%."
-  }
+  },
+  "notYet": [
+    {
+      "id": "ny-scoop",
+      "name": "SCOOP storage containers",
+      "after": "meet-the-heders",
+      "text": "Meet the Heders gives you the cut-off tool. Both characters keep it."
+    },
+    {
+      "id": "ny-jason-house",
+      "name": "Delores + $5k Rainy Day Fund at Jason's old house",
+      "after": "meet-the-heders",
+      "text": "Police red zone until about here."
+    },
+    {
+      "id": "ny-banks",
+      "name": "Bank jobs (22), payday loans (7), fencing marked bills",
+      "after": "credit-check",
+      "text": "Credit Check gives you the Dye Pack Jammer."
+    },
+    {
+      "id": "ny-vaults",
+      "name": "Big bank vaults (8)",
+      "after": "wheres-the-money",
+      "text": "Chapter 4 side mission That's Where The Money Is... Do it before the Chapter 4 point of no return."
+    },
+    {
+      "id": "ny-optional",
+      "name": "Chapter 4 and 5 optional missions",
+      "after": "ocean-beach",
+      "text": "Optional missions keep unlocking each chapter, so the 6% can't be finished until the end."
+    },
+    {
+      "id": "ny-kalaga",
+      "name": "Mount Kalaga summit meditation",
+      "after": "the-end-of-the-road",
+      "text": "Opens late in the story. Some spots also need a solo visit as both Jason and Lucia."
+    },
+    {
+      "id": "ny-100",
+      "name": "In-game 100% checklist",
+      "after": "the-end-of-the-road",
+      "text": "The game's own 100% tab only appears after the story ends."
+    }
+  ],
+  "goBack": [
+    {
+      "id": "gb-missing-persons",
+      "name": "Kelly County missing persons case",
+      "where": "Already started (poster scanned). Warehouse east of Moses's garage, then junkyard, trailer park, lake. Needs both Jason and Lucia. Manual save first; check Port Gellhorn isn't red on the map.",
+      "after": "meet-the-heders"
+    },
+    {
+      "id": "gb-skunk-ape",
+      "name": "Skunk Ape quest (Kirk)",
+      "where": "Jason reads a flyer (Skeeter's bar, Hamlet), calls Kirk. Night at Pelican River, 3 tree effigies, finale as Lucia at Cottonmouth Lake. Shoot Mr. Mangrove for $10k."
+    },
+    {
+      "id": "gb-jason-house",
+      "name": "Delores + $5k Rainy Day Fund",
+      "where": "Jason's burned Key Lento house: Delores under the back stairs (visit as both), $5k under the bedroom floorboards.",
+      "after": "meet-the-heders"
+    },
+    {
+      "id": "gb-wardrobe-check",
+      "name": "Wardrobe check: Andy's jacket (Lucia), Rusty Anchor tee and cap (Jason)",
+      "where": "Look in each character's wardrobe. If missing, they're gone, but cosmetic only."
+    },
+    {
+      "id": "gb-pool",
+      "name": "Pool opponents (5 of 7 for 100%)",
+      "where": "Delights in Port Gellhorn or any of the 17 tables. Fee to play, double back if you win."
+    }
+  ]
 }

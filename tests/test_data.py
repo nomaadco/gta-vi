@@ -18,6 +18,7 @@ def checkable_ids():
     for g in CAT["missables"]:
         ids += [i["id"] for i in g["items"]]
     ids += [p["id"] for p in CAT["pins"]]
+    ids += [g["id"] for g in CAT.get("goBack", [])]
     ids += [x["id"] for x in CAT["tattoos"] + CAT["clothing"] + CAT["hundred"] + CAT.get("parlors", []) + CAT.get("stores", []) + [e for m in CAT.get("money", []) for e in m["earn"]]]
     return ids
 
@@ -41,6 +42,11 @@ class CatalogTests(unittest.TestCase):
 
 
 class ProgressTests(unittest.TestCase):
+    def test_not_yet_points_at_missions(self):
+        ids = set(checkable_ids())
+        for n in CAT.get("notYet", []):
+            self.assertIn(n["after"], ids, n["name"])
+
     def test_sources_are_links(self):
         self.assertTrue(CAT.get("sources"))
         for s in CAT["sources"]:

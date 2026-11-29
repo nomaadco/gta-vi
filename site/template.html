@@ -252,6 +252,9 @@ const views = {
     <div class="foot">Last update ${esc(P.updated||"")}. Tap the line above to change it.</div></div>
   </section>
   ${alerts.length?`<section class="panel"><h3>Heads up</h3><div class="list" style="gap:8px">${alerts.map(a=>`<div class="alert ${a.level==="warn"?"warn":""}"><div class="t">${esc(a.title)}</div><div class="s">${esc(a.text)}</div></div>`).join("")}</div></section>`:""}
+  ${(()=>{ const gb=(C.goBack||[]).filter(g=>!isDone(g.id)); return gb.length?`<section class="panel"><h3>Go back for</h3><div class="list">${gb.map(g=>chk(g.id, esc(g.name), esc(g.where), g.after&&!isDone(g.after)?'<span class="tag time">After Meet the Heders</span>':"")).join("")}</div><p class="foot">Missed in Chapters 1 and 2, still doable. Tick each one when it's done.</p></section>`:"" })()}
+  ${(()=>{ const ny=(C.notYet||[]).filter(n=>!isDone(n.after)); const nm=id=>{ for(const s of C.story) for(const m of [...s.missions,...(s.side||[])]) if(m.id===id) return m.name.split(" (")[0]; return id };
+    return ny.length?`<section class="panel"><h3>Can't do yet</h3><div class="list" style="gap:8px">${ny.map(n=>`<div class="alert warn"><div class="t">${esc(n.name)}</div><div class="s">Opens after ${esc(nm(n.after))}. ${esc(n.text)}</div></div>`).join("")}</div><p class="foot">Everything else can be done now. Items drop off this list once you tick the mission that opens them.</p></section>`:"" })()}
   <section class="panel"><h3>Collectibles</h3>${collGrid(false)}</section>`;
  },
  story(){
