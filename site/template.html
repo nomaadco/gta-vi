@@ -74,6 +74,7 @@ h3{font-family:var(--display);font-size:17px;text-transform:uppercase;letter-spa
 .tag.miss{background:color-mix(in srgb,var(--bad) 22%,transparent);color:var(--bad)}
 .tag.time{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
 .tag.who{background:color-mix(in srgb,var(--teal) 20%,transparent);color:var(--teal)}
+.tag.extra{background:color-mix(in srgb,var(--muted) 20%,transparent);color:var(--muted)}
 details.side{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
 details.side summary{cursor:pointer;list-style:none}
 details.side summary h3{display:inline-flex;gap:10px;align-items:center;margin:0}
@@ -217,7 +218,7 @@ async function push(){
 const all = [];
 C.story.forEach(s => s.missions.forEach(m => all.push(m.id)));
 const who = w => w ? `<span class="tag who">${esc(w)} only</span>`.replace("Solo only","Solo") : "";
-const tag = t => t==="pnr" ? '<span class="tag pnr">No return</span>' : t==="time" ? '<span class="tag time">Timed</span>' : t==="miss" ? '<span class="tag miss">Missable</span>' : "";
+const tag = t => t==="pnr" ? '<span class="tag pnr">No return</span>' : t==="time" ? '<span class="tag time">Timed</span>' : t==="miss" ? '<span class="tag miss">Missable</span>' : t==="extra" ? '<span class="tag extra">Extra, no reward</span>' : "";
 const chk = (id, name, meta, extra) => `<label class="item${isDone(id)?" done":""}"><input type="checkbox" data-id="${esc(id)}"${isDone(id)?" checked":""}><span class="txt"><span class="name">${name}</span>${extra||""}${meta?`<br><span class="meta">${meta}</span>`:""}</span></label>`;
 const countOf = c => P.counts[c.id] || 0;
 // Estimate of the in-game 100% score, using IGN's category weights
