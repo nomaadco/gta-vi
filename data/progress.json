@@ -76,7 +76,8 @@
     "miss-ue-ganado": true,
     "miss-capri-shotgun": true,
     "miss-vicki-dance": true,
-    "miss-wyman-buggy": true
+    "miss-wyman-buggy": true,
+    "miss-impounded": true
   },
   "counts": {
     "shipwrecks": 6,
