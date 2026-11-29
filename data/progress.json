@@ -61,7 +61,18 @@
     "unwanted-attention": true,
     "whats-in-the-bag": true,
     "wyman-car": true,
-    "gone-fishing": true
+    "gone-fishing": true,
+    "miss-lost-drugs": true,
+    "miss-ring-the-bell": true,
+    "miss-andy-clothes": true,
+    "miss-tomas-necklace": true,
+    "miss-lucia-sunglasses": true,
+    "miss-macizo-cigar": true,
+    "miss-donnie-aviators": true,
+    "miss-donnie-38": true,
+    "miss-donnie-dropoff": true,
+    "miss-andy-jacket": true,
+    "miss-ue-enduro-kayak": true
   },
   "counts": {
     "shipwrecks": 6,
