@@ -41,6 +41,11 @@ class CatalogTests(unittest.TestCase):
 
 
 class ProgressTests(unittest.TestCase):
+    def test_not_yet_points_at_missions(self):
+        ids = set(checkable_ids())
+        for n in CAT.get("notYet", []):
+            self.assertIn(n["after"], ids, n["name"])
+
     def test_sources_are_links(self):
         self.assertTrue(CAT.get("sources"))
         for s in CAT["sources"]:
