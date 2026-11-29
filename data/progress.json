@@ -1,0 +1,37 @@
+{
+  "updated": "2026-11-27",
+  "now": "Breakfast Run, then Coffee Break",
+  "done": {
+    "feng-shui": true,
+    "coming-home": true,
+    "island-dreams": true,
+    "tourist-trap": true,
+    "behind-on-payments": true,
+    "daily-driver": true,
+    "slam-dunk": true,
+    "lucia-balcony-meditation": true,
+    "living-room-console-games": true,
+    "family-savings-5k": true,
+    "card-victor-maravilla": true,
+    "card-bryson-powers": true,
+    "card-vicki": true,
+    "mag-help-me-help-you": true,
+    "mag-wizard-wang": true,
+    "wyman-car": true,
+    "pay-linda": true,
+    "pin-noche": true,
+    "pin-jason-mags": true,
+    "pin-jason-hoop": true,
+    "pin-motel-cards": true,
+    "pin-motel-mags": true,
+    "don-gone": true
+  },
+  "counts": {
+    "shipwrecks": 6,
+    "meditations": 1,
+    "animals": 4,
+    "mags": 7,
+    "hoops": 1,
+    "cards": 3
+  }
+}

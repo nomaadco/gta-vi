@@ -1,0 +1,465 @@
+{
+  "story": [
+    {
+      "id": "ch1",
+      "name": "Chapter 1 · Leonida Keys",
+      "missions": [
+        {
+          "id": "feng-shui",
+          "name": "Feng Shui"
+        },
+        {
+          "id": "coming-home",
+          "name": "Coming Home"
+        },
+        {
+          "id": "island-dreams",
+          "name": "Island Dreams"
+        },
+        {
+          "id": "don-gone",
+          "name": "Don Gone",
+          "note": "Grab Donnie's Aviator Glasses and revolver in the trailer, and the H&L .38 from the car trunk before destroying the car."
+        },
+        {
+          "id": "tourist-trap",
+          "name": "Tourist Trap",
+          "flag": "pnr",
+          "note": "Chapter 1 cash resets after this. Only family savings carries over."
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "name": "Chapter 2 · Paradise Lost",
+      "missions": [
+        {
+          "id": "behind-on-payments",
+          "name": "Behind on Payments"
+        },
+        {
+          "id": "daily-driver",
+          "name": "Daily Driver"
+        },
+        {
+          "id": "slam-dunk",
+          "name": "Slam Dunk"
+        },
+        {
+          "id": "feed-the-cats",
+          "name": "Feed the cats"
+        },
+        {
+          "id": "recover-delores",
+          "name": "Recover Delores"
+        },
+        {
+          "id": "pick-up-a-gun",
+          "name": "Pick Up a Gun"
+        },
+        {
+          "id": "sell-declasse-van",
+          "name": "Sell the stolen Declasse van to Moses"
+        },
+        {
+          "id": "breakfast-run",
+          "name": "Breakfast Run"
+        },
+        {
+          "id": "coffee-break",
+          "name": "Coffee Break"
+        },
+        {
+          "id": "checking-out",
+          "name": "Checking Out",
+          "flag": "pnr",
+          "note": "Needs $15k saved. Make a manual save first."
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "name": "Chapter 3 · Vice City",
+      "missions": [
+        {
+          "id": "welcome-to-vice-city",
+          "name": "Welcome to Vice City"
+        },
+        {
+          "id": "credit-check",
+          "name": "Credit Check",
+          "note": "Unlocks the Dye Pack Jammer for small banks."
+        },
+        {
+          "id": "race-against-yago",
+          "name": "Race Against Yago",
+          "flag": "time",
+          "note": "Timed. Do it right away or Yago's Brother To Brother line locks."
+        },
+        {
+          "id": "brother-to-brother",
+          "name": "Brother To Brother"
+        },
+        {
+          "id": "cartel-heist",
+          "name": "Cartel Heist",
+          "flag": "pnr"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "name": "Chapter 4",
+      "missions": [
+        {
+          "id": "wheres-the-money",
+          "name": "That's Where The Money Is...",
+          "flag": "miss",
+          "note": "Wait at the Cafe. Opens 8 large bank vaults ($100k to $205k each). Do it before the Chapter 4 point of no return."
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "name": "Chapter 5",
+      "missions": []
+    }
+  ],
+  "missables": [
+    {
+      "id": "before-tourist-trap",
+      "when": "Before Tourist Trap (Ch 1)",
+      "items": [
+        {
+          "id": "lucia-balcony-meditation",
+          "name": "Lucia's balcony meditation",
+          "where": "Jason's house, morning. Follow her to the balcony."
+        },
+        {
+          "id": "living-room-console-games",
+          "name": "Living room console games",
+          "where": "Jason's house, with Cal"
+        },
+        {
+          "id": "family-savings-5k",
+          "name": "Keep $5k in family savings",
+          "where": "Everything else resets"
+        }
+      ]
+    },
+    {
+      "id": "before-checking-out",
+      "when": "Before Checking Out (Ch 2)",
+      "items": [
+        {
+          "id": "card-victor-maravilla",
+          "name": "Victor Maravilla card",
+          "where": "Starlet Motel kitchen fridge"
+        },
+        {
+          "id": "card-bryson-powers",
+          "name": "Bryson Powers card",
+          "where": "Starlet Motel laundry washer"
+        },
+        {
+          "id": "card-vicki",
+          "name": "Vicki card",
+          "where": "Motel office bathroom"
+        },
+        {
+          "id": "mag-help-me-help-you",
+          "name": "Help Me Help You Help Me (mag)",
+          "where": "Motel reception"
+        },
+        {
+          "id": "mag-wizard-wang",
+          "name": "Children of Wizard Wang (mag)",
+          "where": "Motel cafeteria"
+        },
+        {
+          "id": "wyman-car",
+          "name": "Help Wyman with his car",
+          "where": "Motel parking lot"
+        },
+        {
+          "id": "pay-linda",
+          "name": "Pay Linda $900",
+          "where": "Gets Lucia's necklace back"
+        },
+        {
+          "id": "delights-pool",
+          "name": "Pool at Delights Cabaret",
+          "where": "Port Gellhorn. Not confirmed missable."
+        }
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "when": "Chapter 3, act fast",
+      "items": [
+        {
+          "id": "race-against-yago-miss",
+          "name": "Race Against Yago",
+          "where": "Timed. Do it as soon as it appears.",
+          "flag": "time"
+        },
+        {
+          "id": "mag-passion-bc",
+          "name": "Passion B.C. (mag)",
+          "where": "Bayside Apartment, by the bathtub"
+        },
+        {
+          "id": "mag-two-pricks",
+          "name": "Two Pricks in the Bush (mag)",
+          "where": "Bayside Apartment, table by the TV"
+        }
+      ]
+    },
+    {
+      "id": "before-ch4-end",
+      "when": "Before the Ch 4 point of no return",
+      "items": [
+        {
+          "id": "wheres-the-money-miss",
+          "name": "That's Where The Money Is...",
+          "where": "Wait at the Cafe. 8 large bank vaults."
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alert-delores",
+      "level": "warn",
+      "title": "Delores and the $5k Rainy Day Fund",
+      "text": "Jason's burned Key Lento house: $5k under the bedroom floorboards, Delores under the back stairs. Red zone in Ch 2, easiest early Ch 3.",
+      "until": "recover-delores"
+    },
+    {
+      "id": "alert-kyle",
+      "level": "bad",
+      "title": "Kyle must survive at McKittrick Farm",
+      "text": "If his plane crashes you lose Collect Chemicals and the Strangers and Freaks trophy. Save first.",
+      "until": "checking-out"
+    },
+    {
+      "id": "alert-checking-out",
+      "level": "bad",
+      "title": "Manual save before Checking Out",
+      "text": "Point of no return for Chapter 2. Have $15k saved.",
+      "until": "checking-out"
+    },
+    {
+      "id": "alert-yago",
+      "level": "bad",
+      "title": "Race Against Yago is timed",
+      "text": "When it shows up in Chapter 3, do it right away.",
+      "until": "race-against-yago",
+      "after": "checking-out"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "shipwrecks",
+      "name": "Kenton shipwrecks",
+      "total": 7,
+      "note": "Known: Noche, Ética Laxa, Urca de Cinco Torres, Lujuriosa, Urca de Santa Sierra"
+    },
+    {
+      "id": "meditations",
+      "name": "Meditations",
+      "total": 18
+    },
+    {
+      "id": "animals",
+      "name": "Animals (WAiNK)",
+      "total": 255
+    },
+    {
+      "id": "mags",
+      "name": "Mags, books & comics",
+      "total": 34
+    },
+    {
+      "id": "hoops",
+      "name": "Hoops",
+      "total": 100
+    },
+    {
+      "id": "cards",
+      "name": "Cards",
+      "total": 480
+    },
+    {
+      "id": "flamingos",
+      "name": "Flamingos",
+      "total": 125
+    },
+    {
+      "id": "stunts",
+      "name": "Stunt jumps",
+      "total": 397
+    },
+    {
+      "id": "vehicles",
+      "name": "WAiNK vehicles",
+      "total": 277
+    },
+    {
+      "id": "stickups",
+      "name": "Stick-ups",
+      "total": 91
+    },
+    {
+      "id": "smash",
+      "name": "Smash 'n' grabs",
+      "total": 35
+    },
+    {
+      "id": "challenges",
+      "name": "Challenges",
+      "total": 80
+    },
+    {
+      "id": "styles",
+      "name": "Styles",
+      "total": 79
+    },
+    {
+      "id": "weapons",
+      "name": "Weapons",
+      "total": 66
+    },
+    {
+      "id": "races",
+      "name": "Races",
+      "total": 40
+    },
+    {
+      "id": "race-golds",
+      "name": "Race golds",
+      "total": 13
+    },
+    {
+      "id": "underwater",
+      "name": "Underwater discoveries",
+      "total": 33
+    }
+  ],
+  "pinTypes": {
+    "card": [
+      "Cards",
+      "#3fc1b0"
+    ],
+    "mag": [
+      "Mags",
+      "#f2c14e"
+    ],
+    "wreck": [
+      "Shipwrecks",
+      "#7aa7ff"
+    ],
+    "animal": [
+      "Animals",
+      "#57d18c"
+    ],
+    "hoop": [
+      "Hoops",
+      "#ffb36b"
+    ],
+    "tattoo": [
+      "Tattoo parlors",
+      "#ff7a59"
+    ],
+    "cloth": [
+      "Clothing stores",
+      "#d58cff"
+    ]
+  },
+  "pins": [
+    {
+      "id": "pin-noche",
+      "type": "wreck",
+      "x": 150,
+      "y": 470,
+      "name": "Noche shipwreck",
+      "area": "Off Key Lento"
+    },
+    {
+      "id": "pin-jason-mags",
+      "type": "mag",
+      "x": 330,
+      "y": 455,
+      "name": "Jason's house mags (5)",
+      "area": "Peach Palm Dr, Key Lento"
+    },
+    {
+      "id": "pin-jason-hoop",
+      "type": "hoop",
+      "x": 318,
+      "y": 470,
+      "name": "Jason's house hoop",
+      "area": "Bottom of the stairs, Peach Palm Dr"
+    },
+    {
+      "id": "pin-motel-cards",
+      "type": "card",
+      "x": 520,
+      "y": 175,
+      "name": "Starlet Motel cards (3)",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "pin-motel-mags",
+      "type": "mag",
+      "x": 540,
+      "y": 190,
+      "name": "Starlet Motel mags (2)",
+      "area": "Port Gellhorn"
+    },
+    {
+      "id": "pin-bayside-mags",
+      "type": "mag",
+      "x": 655,
+      "y": 300,
+      "name": "Bayside Apartment mags (2)",
+      "area": "Vice City"
+    }
+  ],
+  "tattoos": [],
+  "clothing": [
+    {
+      "id": "donnie-aviators",
+      "name": "Donnie's Aviator Glasses",
+      "where": "Don Gone, in Donnie's trailer",
+      "price": "Free"
+    }
+  ],
+  "hundred": [
+    {
+      "id": "story-done",
+      "name": "Finish the main story",
+      "reward": "Unlocks the in-game 100% checklist (Progress > Stats)"
+    },
+    {
+      "id": "all-meditations",
+      "name": "All 18 meditations",
+      "reward": "To be confirmed"
+    },
+    {
+      "id": "all-shipwrecks",
+      "name": "All 7 Kenton shipwrecks",
+      "reward": "To be confirmed"
+    },
+    {
+      "id": "all-animals",
+      "name": "All 255 animals",
+      "reward": "To be confirmed"
+    },
+    {
+      "id": "true-100",
+      "name": "True 100%",
+      "reward": "Everything here plus every optional and stranger mission"
+    }
+  ]
+}

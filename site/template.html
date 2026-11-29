@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Leonida 100% Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Field-notebook app. Sticky top bar + tabs, one column of panels. Dark by choice. */
+:root{
+  --bg:#0f1a1f; --panel:#16252c; --panel2:#1d3039; --line:#2a434e;
+  --fg:#e6efe9; --muted:#8fa7a6; --accent:#ff7a59; --teal:#3fc1b0;
+  --ok:#57d18c; --warn:#f2c14e; --bad:#ff5d73;
+  --display:"Archivo Narrow","Arial Narrow",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:12px;padding-block:12px 8px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.02em;text-transform:uppercase}
+.brand span{color:var(--accent)}
+.sync{margin-left:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted);background:none;cursor:pointer;font-family:var(--body)}
+.sync.ok{color:var(--ok);border-color:color-mix(in srgb,var(--ok) 40%,transparent)}
+.sync.pending{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 40%,transparent)}
+.sync.err{color:var(--bad);border-color:color-mix(in srgb,var(--bad) 40%,transparent)}
+.tabs{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.tabs button{flex:none;background:none;border:0;color:var(--muted);font:600 14px var(--body);padding:8px 12px;border-radius:8px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--panel2);color:var(--fg)}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+main{padding-block:18px 60px;display:grid;gap:18px}
+h2{font-family:var(--display);font-size:24px;text-transform:uppercase;letter-spacing:.03em;margin:0;text-wrap:balance}
+h3{font-family:var(--display);font-size:17px;text-transform:uppercase;letter-spacing:.04em;margin:0 0 8px;color:var(--muted)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.banner{font-size:13px;color:var(--muted);border-left:3px solid var(--warn);padding:6px 12px;background:var(--panel)}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.ring{width:132px;height:132px}
+.now{display:grid;gap:6px;min-width:0}
+.now .ch{font-family:var(--mono);font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.08em}
+.now .mis{font-family:var(--display);font-size:26px;line-height:1.1;background:none;border:1px dashed transparent;color:var(--fg);padding:2px 4px;margin-left:-4px;width:100%;resize:none;overflow:hidden}
+.now .mis:hover,.now .mis:focus{border-color:var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.cat{background:var(--panel2);border-radius:10px;padding:12px;display:grid;gap:6px;min-width:0}
+.cat .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.cat b{font-weight:600}
+.num{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums;color:var(--muted)}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal)}
+.step{display:flex;gap:4px;align-items:center}
+.step button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--fg);font:600 16px var(--body);cursor:pointer}
+.alert{padding:12px;border-radius:10px;background:var(--panel2);border-left:4px solid var(--bad)}
+.alert.warn{border-left-color:var(--warn)}
+.alert .t{font-weight:600}
+.alert .s{font-size:13px;color:var(--muted)}
+.list{display:grid;gap:2px}
+.item{display:flex;align-items:flex-start;gap:12px;padding:10px 8px;border-radius:8px;cursor:pointer}
+.item:hover{background:var(--panel2)}
+.item input{width:20px;height:20px;accent-color:var(--ok);flex:none;margin-top:2px}
+.item .txt{min-width:0;flex:1}
+.item .name{font-weight:500}
+.item.done .name{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+.item .meta{font-size:13px;color:var(--muted)}
+.tag{display:inline-block;font:600 11px var(--body);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:1px}
+.tag.miss{background:color-mix(in srgb,var(--bad) 22%,transparent);color:var(--bad)}
+.tag.time{background:color-mix(in srgb,var(--warn) 22%,transparent);color:var(--warn)}
+.tag.pnr{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--accent)}
+.spoil{filter:blur(6px);user-select:none;transition:filter .2s}
+.spoil.show{filter:none}
+.chhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.toggle{background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:500 13px var(--body);cursor:pointer}
+.mapbox{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b2a36}
+.mapbox svg{display:block;width:100%;height:auto}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.filters label{display:flex;align-items:center;gap:6px;font-size:13px;background:var(--panel2);padding:5px 10px;border-radius:999px;cursor:pointer}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.pin{cursor:pointer}
+.pin circle{stroke:#0b2a36;stroke-width:2}
+.pin.found circle{opacity:.35}
+.pop{position:absolute;left:12px;right:12px;bottom:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pop .txt{flex:1;min-width:160px}
+.btn{background:var(--accent);color:#1a0d08;border:0;border-radius:8px;padding:8px 14px;font:600 14px var(--body);cursor:pointer}
+.btn.ghost{background:var(--panel2);color:var(--fg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.card{background:var(--panel2);border-radius:10px;padding:12px;display:grid;gap:4px;cursor:pointer;border:1px solid transparent}
+.card.done{border-color:color-mix(in srgb,var(--ok) 50%,transparent)}
+.card .k{font-size:12px;color:var(--muted)}
+.foot{font-size:13px;color:var(--muted)}
+.field{display:grid;gap:6px;margin-block:10px}
+.field input{background:var(--panel2);border:1px solid var(--line);border-radius:8px;color:var(--fg);padding:10px;font:14px var(--mono);width:100%}
+ol.steps{margin:0;padding-left:20px;display:grid;gap:4px;color:var(--muted);font-size:14px}
+@media (max-width:520px){.hero{grid-template-columns:1fr;justify-items:start}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">Leonida <span>100%</span></div>
+      <button class="sync" id="sync" type="button">Saved in this browser</button>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button role="tab" data-v="home" aria-selected="true">Today</button>
+      <button role="tab" data-v="story">Missions</button>
+      <button role="tab" data-v="miss">Missables</button>
+      <button role="tab" data-v="coll">Collectibles</button>
+      <button role="tab" data-v="map">Map</button>
+      <button role="tab" data-v="style">Tattoos &amp; Clothes</button>
+      <button role="tab" data-v="hundred">100% Rewards</button>
+      <button role="tab" data-v="setup">Sync</button>
+    </nav>
+  </div>
+</header>
+<div class="wrap"><main id="app"></main></div>
+
+<script>
+window.CATALOG = /*@CATALOG@*/null;
+window.PROGRESS = /*@PROGRESS@*/null;
+</script>
+<script>
+(function(){
+const REPO = "nomaadco/gta-vi", PATH = "data/progress.json";
+const C = window.CATALOG;
+const store = {
+  get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } },
+  set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} },
+  del(k){ try{ localStorage.removeItem(k) }catch(e){} }
+};
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = () => new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+
+// Progress: what was published, plus any unsaved changes kept in this browser.
+let P = JSON.parse(JSON.stringify(window.PROGRESS || {done:{},counts:{}}));
+let sha = null, dirty = false, timer = null;
+const pending = store.get("gta.pending");
+if (pending) { try { P = JSON.parse(pending); dirty = true } catch(e){} }
+P.done = P.done || {}; P.counts = P.counts || {};
+const ui = (()=>{ try{ return JSON.parse(store.get("gta.ui")||"{}") }catch(e){ return {} } })();
+const saveUi = () => store.set("gta.ui", JSON.stringify(ui));
+
+const isDone = id => !!P.done[id];
+function setDone(id, v){ if (v) P.done[id] = true; else delete P.done[id]; changed() }
+function setCount(id, n){ const c = C.collectibles.find(x=>x.id===id); P.counts[id] = Math.max(0, Math.min(c.total, n)); changed() }
+function changed(){
+  P.updated = today(); dirty = true;
+  store.set("gta.pending", JSON.stringify(P));
+  status(); clearTimeout(timer); timer = setTimeout(push, 4000);
+}
+
+// GitHub sync (needs a key saved on the Sync tab)
+const token = () => store.get("gta.token");
+const api = (method, body) => fetch(`https://api.github.com/repos/${REPO}/contents/${PATH}${method==="GET"?"?ref=main":""}`, {
+  method, cache:"no-store",
+  headers:{ "Authorization":"Bearer "+token(), "Accept":"application/vnd.github+json" },
+  body: body ? JSON.stringify(body) : undefined
+});
+const b64 = s => { const b = new TextEncoder().encode(s); let t=""; b.forEach(x=>t+=String.fromCharCode(x)); return btoa(t) };
+const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,"")), c=>c.charCodeAt(0)));
+let syncState = "local", syncMsg = "";
+function status(){
+  const el = document.getElementById("sync");
+  el.className = "sync";
+  if (!token()) { el.textContent = dirty ? "Saved in this browser only" : "Not syncing"; return }
+  if (syncState === "err") { el.classList.add("err"); el.textContent = "Not saved, tap for details"; return }
+  if (dirty) { el.classList.add("pending"); el.textContent = "Saving…"; return }
+  el.classList.add("ok"); el.textContent = "Synced";
+}
+async function pull(){
+  if (!token()) return;
+  try {
+    const r = await api("GET");
+    if (!r.ok) throw new Error("GitHub said " + r.status);
+    const j = await r.json(); sha = j.sha;
+    if (!dirty) { P = JSON.parse(unb64(j.content)); P.done = P.done||{}; P.counts = P.counts||{}; render() }
+    syncState = "ok"; status();
+    if (dirty) push();
+  } catch(e) { syncState = "err"; syncMsg = e.message; status() }
+}
+async function push(){
+  if (!token() || !dirty) { status(); return }
+  try {
+    if (!sha) { const r = await api("GET"); if (r.ok) sha = (await r.json()).sha }
+    const body = { message: "Progress update " + today(), content: b64(JSON.stringify(P, null, 2) + "\n"), branch: "main", sha };
+    let r = await api("PUT", body);
+    if (r.status === 409 || r.status === 422) { // file changed elsewhere: take its sha and retry once
+      const g = await api("GET"); if (g.ok) { body.sha = (await g.json()).sha; r = await api("PUT", body) }
+    }
+    if (!r.ok) throw new Error("GitHub said " + r.status);
+    sha = (await r.json()).content.sha;
+    dirty = false; store.del("gta.pending"); syncState = "ok"; syncMsg = "";
+  } catch(e) { syncState = "err"; syncMsg = e.message }
+  status();
+}
+
+// Helpers
+const all = [];
+C.story.forEach(s => s.missions.forEach(m => all.push(m.id)));
+const tag = t => t==="pnr" ? '<span class="tag pnr">No return</span>' : t==="time" ? '<span class="tag time">Timed</span>' : t==="miss" ? '<span class="tag miss">Missable</span>' : "";
+const chk = (id, name, meta, extra) => `<label class="item${isDone(id)?" done":""}"><input type="checkbox" data-id="${esc(id)}"${isDone(id)?" checked":""}><span class="txt"><span class="name">${name}</span>${extra||""}${meta?`<br><span class="meta">${meta}</span>`:""}</span></label>`;
+const countOf = c => P.counts[c.id] || 0;
+function overall(){ let d=0,t=0; C.collectibles.forEach(c=>{ d+=countOf(c); t+=c.total }); return t ? Math.round(d/t*1000)/10 : 0 }
+function currentChapter(){
+  for (const s of C.story) { if (s.missions.length && s.missions.some(m=>!isDone(m.id))) return s }
+  return C.story[C.story.length-1];
+}
+function reached(i){ // chapters you've reached show names; later ones blur
+  const cur = C.story.indexOf(currentChapter()); return i <= cur;
+}
+
+const views = {
+ home(){
+  const p = overall(), r = 54, c = 2*Math.PI*r, ch = currentChapter();
+  const alerts = C.alerts.filter(a => !isDone(a.until) && (!a.after || isDone(a.after)));
+  return `<section class="panel hero">
+   <svg class="ring" viewBox="0 0 132 132" role="img" aria-label="${p}% of tracked collectibles">
+    <circle cx="66" cy="66" r="${r}" fill="none" stroke="var(--line)" stroke-width="10"/>
+    <circle cx="66" cy="66" r="${r}" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 66 66)"/>
+    <text x="66" y="70" text-anchor="middle" font-size="26" font-weight="700" style="fill:var(--fg);font-family:var(--display)">${p}%</text>
+    <text x="66" y="90" text-anchor="middle" font-size="11" style="fill:var(--muted);font-family:var(--display)">COLLECTIBLES</text></svg>
+   <div class="now"><div class="ch">Now playing · ${esc(ch.name.split(" · ")[0])}</div>
+    <textarea class="mis" id="now" rows="2" aria-label="What you're doing next" placeholder="What's next?">${esc(P.now||"")}</textarea>
+    <div class="foot">Last update ${esc(P.updated||"")}. Tap the line above to change it.</div></div>
+  </section>
+  ${alerts.length?`<section class="panel"><h3>Heads up</h3><div class="list" style="gap:8px">${alerts.map(a=>`<div class="alert ${a.level==="warn"?"warn":""}"><div class="t">${esc(a.title)}</div><div class="s">${esc(a.text)}</div></div>`).join("")}</div></section>`:""}
+  <section class="panel"><h3>Collectibles</h3>${collGrid(false)}</section>`;
+ },
+ story(){
+  return `<div class="banner">Spoilers. Missions in chapters you haven't reached are blurred. Tap one to reveal it.</div>` +
+  C.story.map((s,i)=>{
+    const blur = !reached(i), done = s.missions.filter(m=>isDone(m.id)).length;
+    return `<section class="panel"><div class="chhead"><h2>${esc(s.name)}</h2>${blur&&s.missions.length?`<button class="toggle" data-reveal="${i}">Reveal chapter</button>`:`<span class="num">${done}/${s.missions.length}</span>`}</div>
+    ${s.missions.length?`<div class="list">${s.missions.map(m=>chk(m.id, `<span class="${blur?"spoil":""}" data-sp="${i}">${esc(m.name)}</span>`, blur?"":esc(m.note||""), tag(m.flag))).join("")}</div>`:`<p class="foot">Missions get added here as you reach them or as guides list them.</p>`}</section>`;
+  }).join("");
+ },
+ miss(){
+  return `<div class="banner">Things you can lose for good. Each group says when it closes.</div>` +
+  C.missables.map(g=>{ const d = g.items.filter(it=>isDone(it.id)).length;
+   return `<section class="panel"><div class="chhead"><h2>${esc(g.when)}</h2><span class="num">${d}/${g.items.length}</span></div>
+   <div class="list">${g.items.map(it=>chk(it.id, esc(it.name), esc(it.where), tag(it.flag||"miss"))).join("")}</div></section>` }).join("");
+ },
+ coll(){ return `<section class="panel"><h3>Tap + or − as you find things</h3>${collGrid(true)}</section>` },
+ map(){
+  const types = Object.keys(C.pinTypes), on = ui.mapOn || types;
+  const shown = C.pins.filter(p => on.includes(p.type) && !(ui.hideFound && isDone(p.id)));
+  return `<section class="panel"><div class="filters">${types.map(k=>`<label><input type="checkbox" data-f="${k}"${on.includes(k)?" checked":""}><span class="dot" style="background:${C.pinTypes[k][1]}"></span>${esc(C.pinTypes[k][0])}</label>`).join("")}
+   <label><input type="checkbox" data-f="hidefound"${ui.hideFound?" checked":""}>Hide found</label></div>
+  <div class="mapbox"><svg viewBox="0 0 800 560" role="img" aria-label="Sketch map of Leonida with pins">
+   <defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#123b4a" stroke-width="1"/></pattern></defs>
+   <rect width="800" height="560" fill="url(#g)"/>
+   <path d="M360 40 L520 30 L600 90 L640 200 L700 260 L720 380 L680 430 L600 420 L560 360 L470 380 L420 330 L330 350 L280 300 L250 220 L300 140 Z" fill="#1f4a3c" stroke="#2f6a55" stroke-width="2"/>
+   <path d="M600 280 L700 270 L715 380 L660 410 L610 370 Z" fill="#34534f" stroke="#4b7a72"/>
+   <path d="M120 470 q40 -15 70 5 q30 20 60 10 q30 -10 60 -25 q25 -10 50 0" fill="none" stroke="#2f6a55" stroke-width="10" stroke-linecap="round" stroke-dasharray="26 14"/>
+   <g font-family="Archivo Narrow,Arial Narrow,sans-serif" font-size="15" fill="#9fc2b7" letter-spacing="2">
+    <text x="610" y="250">VICE CITY</text><text x="480" y="150">PORT GELLHORN</text><text x="300" y="280">GRASSRIVERS</text><text x="150" y="535">LEONIDA KEYS</text><text x="390" y="95">MT KALAGA</text></g>
+   ${shown.map(p=>`<g class="pin${isDone(p.id)?" found":""}" data-pin="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.name)}"><circle cx="${p.x}" cy="${p.y}" r="12" fill="${C.pinTypes[p.type][1]}"/></g>`).join("")}
+  </svg><div class="pop" id="pop" hidden></div></div>
+  <p class="foot">Rough sketch map for now. Pins get added as you find things or as the nightly update brings them in.</p></section>`;
+ },
+ style(){
+  const sec = (title, list, empty) => `<section class="panel"><div class="chhead"><h2>${title}</h2><span class="num">${list.filter(x=>isDone(x.id)).length}/${list.length} owned</span></div>
+   ${list.length?`<div class="cards">${list.map(x=>`<div class="card${isDone(x.id)?" done":""}" data-own="${esc(x.id)}" tabindex="0" role="button"><b>${esc(x.name)}</b><span class="k">${esc(x.where)}${x.price?" · "+esc(x.price):""}</span><span class="k">${isDone(x.id)?"Owned":"Tap to mark owned"}</span></div>`).join("")}</div>`:`<p class="foot">${empty}</p>`}</section>`;
+  return sec("Tattoos", C.tattoos, "The tattoo catalog fills in from the nightly update.") + sec("Clothing", C.clothing, "The clothing catalog fills in from the nightly update.");
+ },
+ hundred(){
+  return `<div class="banner">What you get for finishing each set. Rewards fill in as guides confirm them.</div><section class="panel"><div class="list">${C.hundred.map(h=>chk(h.id, esc(h.name), esc(h.reward))).join("")}</div></section>`;
+ },
+ setup(){
+  return `<section class="panel"><h2>Sync between devices</h2>
+   <p class="foot">Your checkmarks save to the tracker's GitHub repo, so your iPad and PC show the same thing. Each device needs a GitHub key once.</p>
+   <ol class="steps">
+    <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener" style="color:var(--teal)">GitHub, new fine-grained token</a>.</li>
+    <li>Name it "GTA tracker". Repository access: <b>Only select repositories</b>, pick <b>nomaadco/gta-vi</b>.</li>
+    <li>Permissions: <b>Contents</b>, set to <b>Read and write</b>. Generate it and copy it.</li>
+    <li>Paste it below and tap Save key.</li>
+   </ol>
+   <div class="field"><label for="tok" class="foot">GitHub key (stays on this device only)</label><input id="tok" type="password" autocomplete="off" placeholder="${token()?"Key saved on this device":"github_pat_…"}"></div>
+   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="savetok" type="button">Save key</button>${token()?`<button class="btn ghost" id="deltok" type="button">Remove key</button>`:""}</div>
+   <p class="foot" id="tokmsg">${syncState==="err"?"Last sync problem: "+esc(syncMsg)+". Check that the key has Contents read and write on nomaadco/gta-vi.":""}</p>
+  </section>`;
+ }
+};
+function collGrid(edit){
+  return `<div class="grid">${C.collectibles.map(c=>{ const n = countOf(c);
+   return `<div class="cat"><div class="row"><b>${esc(c.name)}</b><span class="num">${n}/${c.total}</span></div><div class="bar"><i style="width:${n/c.total*100}%"></i></div>
+   ${edit?`<div class="row"><span class="foot">${esc(c.note||"")}</span><span class="step"><button type="button" data-dec="${c.id}" aria-label="One less">−</button><button type="button" data-inc="${c.id}" aria-label="One more">+</button></span></div>`:""}</div>` }).join("")}</div>`;
+}
+
+let cur = "home";
+const app = document.getElementById("app");
+function render(){ app.innerHTML = views[cur](); bind(); status() }
+function bind(){
+ app.querySelectorAll("input[data-id]").forEach(el => el.onchange = () => { setDone(el.dataset.id, el.checked); render() });
+ app.querySelectorAll(".spoil").forEach(el => el.closest("label").addEventListener("click", e => { if (!el.classList.contains("show")) { e.preventDefault(); el.classList.add("show") } }));
+ app.querySelectorAll("[data-reveal]").forEach(b => b.onclick = () => app.querySelectorAll(`[data-sp="${b.dataset.reveal}"]`).forEach(x=>x.classList.add("show")));
+ app.querySelectorAll("[data-own]").forEach(c => { const f = () => { setDone(c.dataset.own, !isDone(c.dataset.own)); render() }; c.onclick = f; c.onkeydown = e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); f() } } });
+ app.querySelectorAll("[data-inc]").forEach(b => b.onclick = () => { setCount(b.dataset.inc, (P.counts[b.dataset.inc]||0)+1); render() });
+ app.querySelectorAll("[data-dec]").forEach(b => b.onclick = () => { setCount(b.dataset.dec, (P.counts[b.dataset.dec]||0)-1); render() });
+ const now = document.getElementById("now"); if (now) now.onchange = () => { P.now = now.value.trim(); changed(); render() };
+ app.querySelectorAll("input[data-f]").forEach(el => el.onchange = () => {
+  if (el.dataset.f === "hidefound") ui.hideFound = el.checked;
+  else ui.mapOn = [...app.querySelectorAll("input[data-f]:checked")].map(x=>x.dataset.f).filter(x=>x!=="hidefound");
+  saveUi(); render() });
+ app.querySelectorAll("[data-pin]").forEach(g => { const open = () => { const p = C.pins.find(x=>x.id===g.dataset.pin), pop = document.getElementById("pop"), d = isDone(p.id);
+  pop.innerHTML = `<span class="dot" style="background:${C.pinTypes[p.type][1]}"></span><div class="txt"><b>${esc(p.name)}</b><br><span class="foot">${esc(p.area)}</span></div><button class="btn${d?" ghost":""}" id="mark" type="button">${d?"Mark not found":"Mark found"}</button><button class="btn ghost" id="close" type="button">Close</button>`;
+  pop.hidden = false;
+  document.getElementById("mark").onclick = () => { setDone(p.id, !d); render() };
+  document.getElementById("close").onclick = () => { pop.hidden = true } };
+  g.onclick = open; g.onkeydown = e => { if (e.key==="Enter") open() } });
+ const st = document.getElementById("savetok"); if (st) st.onclick = () => { const v = document.getElementById("tok").value.trim(); if (v) { store.set("gta.token", v); syncState = "local"; pull().then(render); render() } };
+ const dt = document.getElementById("deltok"); if (dt) dt.onclick = () => { store.del("gta.token"); render() };
+}
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => { document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected", x===b)); cur = b.dataset.v; render(); window.scrollTo(0,0) });
+document.getElementById("sync").onclick = () => document.querySelector('.tabs button[data-v="setup"]').click();
+render(); pull();
+})();
+</script>
+</body>
+</html>
