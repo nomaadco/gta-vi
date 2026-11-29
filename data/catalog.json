@@ -1169,7 +1169,8 @@
         {
           "id": "miss-vicki-dance",
           "name": "Vicki's dance at Delights Cabaret",
-          "where": "Right after Girls' Trip, until Vicki quits"
+          "where": "Delights Cabaret, after Girls' Trip, until Vicki quits. One-time scene only: no reward, trophy or 100% credit.",
+          "flag": "extra"
         },
         {
           "id": "miss-wyman-buggy",
