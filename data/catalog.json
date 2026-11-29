@@ -2930,5 +2930,34 @@
       "after": "the-end-of-the-road",
       "text": "The game's own 100% tab only appears after the story ends."
     }
+  ],
+  "goBack": [
+    {
+      "id": "gb-missing-persons",
+      "name": "Kelly County missing persons case",
+      "where": "Already started (poster scanned). Warehouse east of Moses's garage, then junkyard, trailer park, lake. Needs both Jason and Lucia. Manual save first; check Port Gellhorn isn't red on the map.",
+      "after": "meet-the-heders"
+    },
+    {
+      "id": "gb-skunk-ape",
+      "name": "Skunk Ape quest (Kirk)",
+      "where": "Jason reads a flyer (Skeeter's bar, Hamlet), calls Kirk. Night at Pelican River, 3 tree effigies, finale as Lucia at Cottonmouth Lake. Shoot Mr. Mangrove for $10k."
+    },
+    {
+      "id": "gb-jason-house",
+      "name": "Delores + $5k Rainy Day Fund",
+      "where": "Jason's burned Key Lento house: Delores under the back stairs (visit as both), $5k under the bedroom floorboards.",
+      "after": "meet-the-heders"
+    },
+    {
+      "id": "gb-wardrobe-check",
+      "name": "Wardrobe check: Andy's jacket (Lucia), Rusty Anchor tee and cap (Jason)",
+      "where": "Look in each character's wardrobe. If missing, they're gone, but cosmetic only."
+    },
+    {
+      "id": "gb-pool",
+      "name": "Pool opponents (5 of 7 for 100%)",
+      "where": "Delights in Port Gellhorn or any of the 17 tables. Fee to play, double back if you win."
+    }
   ]
 }
