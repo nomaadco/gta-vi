@@ -94,7 +94,10 @@
     "coffee-break": true,
     "prepare-for-vice-city": true,
     "afternoon-delight": true,
-    "checking-out": true
+    "checking-out": true,
+    "pick-up-a-gun": true,
+    "feed-the-cats": true,
+    "recover-delores": true
   },
   "counts": {
     "shipwrecks": 6,
