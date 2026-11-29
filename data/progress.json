@@ -97,7 +97,16 @@
     "checking-out": true,
     "pick-up-a-gun": true,
     "feed-the-cats": true,
-    "recover-delores": true
+    "recover-delores": true,
+    "sell-declasse-van": true,
+    "check-out-mckittrick-farm": true,
+    "collect-chemicals-for-kyle": true,
+    "thrillbillies": true,
+    "twist-wrist-smash-grab": true,
+    "hit-avery-pawn": true,
+    "hit-kingpin-bowling": true,
+    "impounded-vehicle": true,
+    "veteran-hunted": true
   },
   "counts": {
     "shipwrecks": 6,
