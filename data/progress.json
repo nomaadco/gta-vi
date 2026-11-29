@@ -89,7 +89,12 @@
     "check-in-with-kenton": true,
     "maritime-dispute": true,
     "catch-a-bigger-fish": true,
-    "ring-the-bell": true
+    "ring-the-bell": true,
+    "breakfast-run": true,
+    "coffee-break": true,
+    "prepare-for-vice-city": true,
+    "afternoon-delight": true,
+    "checking-out": true
   },
   "counts": {
     "shipwrecks": 6,
