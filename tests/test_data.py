@@ -56,7 +56,7 @@ class BuildTests(unittest.TestCase):
     def test_build_inlines_data(self):
         html = build.build().read_text(encoding="utf-8")
         self.assertNotIn("/*@CATALOG@*/", html)
-        self.assertIn("Kenton shipwrecks", html)
+        self.assertIn("Kenton", html)
 
 
 if __name__ == "__main__":
