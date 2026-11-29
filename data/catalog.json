@@ -291,8 +291,8 @@
         },
         {
           "id": "recover-delores",
-          "name": "Recover Delores",
-          "note": "Jason's burned Key Lento house, under the back stairs"
+          "name": "Visit Delores (Jason's old house)",
+          "note": "Under the back stairs of Jason's burned Key Lento house. Just a visit: she stays there, no reward or 100% credit. Go with both Jason and Lucia for their lines. Red zone until about Meet the Heders (Ch 3). Grab the $5k Rainy Day Fund under the bedroom floorboards."
         },
         {
           "id": "sell-declasse-van",
@@ -2747,6 +2747,30 @@
       "name": "GTA Culture: Don Gone",
       "url": "https://gtaculture.com/missions/gta-6-don-gone-mission",
       "for": "Don Gone items"
+    },
+    {
+      "group": "Missions",
+      "name": "GameRant: where to find Delores the snake",
+      "url": "https://gamerant.com/gta-6-delores-snake-location-can-you-save-her/",
+      "for": "Delores visit, red zone timing"
+    },
+    {
+      "group": "Missions",
+      "name": "GamingProMax: Delores the snake",
+      "url": "https://gamingpromax.com/gta-6-delores-the-snake/",
+      "for": "Delores visit, no reward"
+    },
+    {
+      "group": "Missions",
+      "name": "Push Square: Skunk Apeology 101 walkthrough",
+      "url": "https://www.pushsquare.com/guides/gta-6-search-for-the-skunk-ape-kirk-skunk-apeology-101-walkthrough",
+      "for": "Skunk Ape quest not missable"
+    },
+    {
+      "group": "Missions",
+      "name": "KeenGamer: missing persons and serial killer walkthrough",
+      "url": "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/",
+      "for": "Missing persons case steps"
     },
     {
       "group": "Missables",
