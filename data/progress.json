@@ -108,7 +108,9 @@
     "impounded-vehicle": true,
     "veteran-hunted": true,
     "steal-vehicles-for-moses": true,
-    "collect-moses-gift": true
+    "collect-moses-gift": true,
+    "ufo-abduction": true,
+    "manhunt-hyde-island": true
   },
   "counts": {
     "shipwrecks": 6,
