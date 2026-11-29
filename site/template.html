@@ -220,7 +220,14 @@ const who = w => w ? `<span class="tag who">${esc(w)} only</span>`.replace("Solo
 const tag = t => t==="pnr" ? '<span class="tag pnr">No return</span>' : t==="time" ? '<span class="tag time">Timed</span>' : t==="miss" ? '<span class="tag miss">Missable</span>' : "";
 const chk = (id, name, meta, extra) => `<label class="item${isDone(id)?" done":""}"><input type="checkbox" data-id="${esc(id)}"${isDone(id)?" checked":""}><span class="txt"><span class="name">${name}</span>${extra||""}${meta?`<br><span class="meta">${meta}</span>`:""}</span></label>`;
 const countOf = c => P.counts[c.id] || 0;
-function overall(){ let d=0,t=0; C.collectibles.forEach(c=>{ if (c.need) { d+=Math.min(countOf(c), c.need); t+=c.need } }); return t ? Math.round(d/t*1000)/10 : 0 }
+// Estimate of the in-game 100% score, using IGN's category weights
+function overall(){
+  const H = C.hundredWeights||{story:50,side:6}, frac = (a)=> a.length ? a.filter(m=>isDone(m.id)).length/a.length : 0;
+  let got = H.story*frac(C.story.flatMap(s=>s.missions)) + H.side*frac(C.story.flatMap(s=>s.side||[])), max = H.story+H.side;
+  C.collectibles.forEach(c=>{ if (!c.weight) return; const goal = typeof c.need==="number" && c.need ? c.need : c.total;
+    got += c.weight*Math.min(countOf(c)/goal, 1); max += c.weight });
+  return max ? Math.round(got/max*1000)/10 : 0;
+}
 function currentChapter(){
   for (const s of C.story) { if (s.missions.length && s.missions.some(m=>!isDone(m.id))) return s }
   return C.story[C.story.length-1];
@@ -234,7 +241,7 @@ const views = {
   const p = overall(), r = 54, c = 2*Math.PI*r, ch = currentChapter();
   const alerts = C.alerts.filter(a => !isDone(a.until) && (!a.after || isDone(a.after)));
   return `<section class="panel hero">
-   <svg class="ring" viewBox="0 0 132 132" role="img" aria-label="${p}% of the collectibles needed for 100%">
+   <svg class="ring" viewBox="0 0 132 132" role="img" aria-label="About ${p}% toward 100% completion">
     <circle cx="66" cy="66" r="${r}" fill="none" stroke="var(--line)" stroke-width="10"/>
     <circle cx="66" cy="66" r="${r}" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round" stroke-dasharray="${c*p/100} ${c}" transform="rotate(-90 66 66)"/>
     <text x="66" y="70" text-anchor="middle" font-size="26" font-weight="700" style="fill:var(--fg);font-family:var(--display)">${p}%</text>
@@ -328,7 +335,7 @@ const views = {
 };
 function collGrid(edit){
   return `<div class="grid">${C.collectibles.map(c=>{ const n = countOf(c);
-   const req = c.need ? `<span class="foot">Need ${esc(c.need)} for 100%${typeof c.need==="number"&&n>=c.need?" ✓":""}</span>` : c.need===0 ? `<span class="foot">Not needed for 100%</span>` : "";
+   const req = c.need ? `<span class="foot">Need ${esc(c.need)} for 100%${typeof c.need==="number"&&n>=c.need?" ✓":""}${c.weight?` · worth ${c.weight}%`:""}</span>` : c.need===0 ? `<span class="foot">Not needed for 100%</span>` : "";
    return `<div class="cat"><div class="row"><b>${esc(c.name)}</b><span class="num">${n}/${c.total}</span></div><div class="bar"><i style="width:${n/c.total*100}%"></i></div>${req}
    ${edit&&c.reward?`<span class="foot" style="color:var(--fg)">${esc(c.reward)}</span>`:""}
    ${edit?`<div class="row"><span class="foot">${esc(c.note||"")}</span><span class="step"><button type="button" data-dec="${c.id}" aria-label="One less">−</button><button type="button" data-inc="${c.id}" aria-label="One more">+</button></span></div>`:""}</div>` }).join("")}</div>`;
