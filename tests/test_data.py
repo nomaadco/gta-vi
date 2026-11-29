@@ -42,7 +42,8 @@ class CatalogTests(unittest.TestCase):
 
 class ProgressTests(unittest.TestCase):
     def test_done_ids_exist(self):
-        unknown = set(PROG["done"]) - set(checkable_ids())
+        mine = {p["id"] for p in PROG.get("pins", [])}
+        unknown = set(PROG["done"]) - set(checkable_ids()) - mine
         self.assertFalse(unknown, f"Progress has ids not in the catalog: {unknown}")
 
     def test_counts_in_range(self):
