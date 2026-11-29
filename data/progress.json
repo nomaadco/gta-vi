@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "now": "Breakfast Run, then Coffee Break",
   "done": {
     "ambulance-chaser": true,
@@ -24,7 +24,6 @@
     "gear-up": true,
     "get-shirleys-rum": true,
     "girls-trip": true,
-    "gone-fishing": true,
     "hey-arnold": true,
     "home-sweet-home": true,
     "how-do-i-look": true,
@@ -61,7 +60,8 @@
     "tourist-trap": true,
     "unwanted-attention": true,
     "whats-in-the-bag": true,
-    "wyman-car": true
+    "wyman-car": true,
+    "gone-fishing": true
   },
   "counts": {
     "shipwrecks": 6,
