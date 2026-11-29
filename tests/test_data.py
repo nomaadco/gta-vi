@@ -18,7 +18,7 @@ def checkable_ids():
     for g in CAT["missables"]:
         ids += [i["id"] for i in g["items"]]
     ids += [p["id"] for p in CAT["pins"]]
-    ids += [x["id"] for x in CAT["tattoos"] + CAT["clothing"] + CAT["hundred"] + CAT.get("parlors", []) + CAT.get("stores", [])]
+    ids += [x["id"] for x in CAT["tattoos"] + CAT["clothing"] + CAT["hundred"] + CAT.get("parlors", []) + CAT.get("stores", []) + [e for m in CAT.get("money", []) for e in m["earn"]]]
     return ids
 
 

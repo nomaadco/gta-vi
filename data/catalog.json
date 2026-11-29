@@ -2200,5 +2200,130 @@
       "tier": "Thrift",
       "note": "Worn graphic tees"
     }
+  ],
+  "money": [
+    {
+      "id": "ch1",
+      "name": "Chapter 1 · Leonida Keys",
+      "keeps": "Only family savings ($5k+) survives Tourist Trap. Guns, attachments, clothes, tattoos and hair are kept.",
+      "loses": "Pocket cash, the floorboard stash, BuckMe checking, and Jason's Ganado and its mods.",
+      "tips": [
+        "Don't grind cash here. Spend leftovers on guns, clothes and tattoos before Tourist Trap.",
+        "Don't mod the Ganado."
+      ],
+      "earn": [
+        {
+          "id": "money-family-savings",
+          "name": "Keep $5k in family savings",
+          "amount": "$5,000"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "name": "Chapter 2 · Paradise Lost",
+      "keeps": "Bank balance.",
+      "loses": "Up to $20k of pocket cash if you're wasted or busted, so deposit often.",
+      "tips": [
+        "Checking Out needs $15k saved."
+      ],
+      "earn": [
+        {
+          "id": "money-rainy-day",
+          "name": "Rainy Day Fund at Jason's burned house",
+          "amount": "$5,000",
+          "note": "Under the bedroom floorboards. Easiest early Ch 3."
+        },
+        {
+          "id": "money-gang-ops",
+          "name": "39 gang ops (narcotics)",
+          "amount": "~$100k fenced"
+        },
+        {
+          "id": "money-moses-cars",
+          "name": "Sell cars to Moses",
+          "amount": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "name": "Chapter 3 · Vice City",
+      "keeps": "Bank balance.",
+      "loses": "Pocket cash if wasted or busted.",
+      "tips": [
+        "Get the Dye Pack Jammer from Credit Check before small banks.",
+        "Use Pay'n'Spray to lose heat."
+      ],
+      "earn": [
+        {
+          "id": "money-randy",
+          "name": "Randy's Wish List",
+          "amount": "~$200k"
+        },
+        {
+          "id": "money-jewelry",
+          "name": "Jewelry store jobs (Yasmani)",
+          "amount": "~$100k"
+        },
+        {
+          "id": "money-small-banks",
+          "name": "Small banks (Yasmani's bank jobs)",
+          "amount": "Varies"
+        },
+        {
+          "id": "money-atm-payday",
+          "name": "Yasmani's ATM and payday loan jobs",
+          "amount": "Varies"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "name": "Chapter 4",
+      "keeps": "Bank balance.",
+      "loses": "The vault jobs if you pass the point of no return first.",
+      "tips": [
+        "Do That's Where The Money Is... before VCIA Takedown."
+      ],
+      "earn": [
+        {
+          "id": "money-vaults",
+          "name": "8 large bank vaults",
+          "amount": "$100k to $205k each",
+          "note": "Wait at the Cafe"
+        }
+      ]
+    },
+    {
+      "id": "anytime",
+      "name": "Any time",
+      "keeps": "",
+      "loses": "",
+      "tips": [],
+      "earn": [
+        {
+          "id": "money-cards",
+          "name": "Sell spare cards at pawn shops",
+          "amount": "$20 to $1,000+ each",
+          "note": "Sold cards still count toward sets"
+        },
+        {
+          "id": "money-cocaine",
+          "name": "Fence flamingo cocaine",
+          "amount": "Varies"
+        },
+        {
+          "id": "money-treasure",
+          "name": "Sell treasure to Kenton",
+          "amount": "~$200 each"
+        },
+        {
+          "id": "money-250k",
+          "name": "Sell $250k of collectibles",
+          "amount": "Unlocks Pixel Art filter"
+        }
+      ]
+    }
   ]
 }
