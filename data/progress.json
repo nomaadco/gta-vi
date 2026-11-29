@@ -106,7 +106,9 @@
     "hit-avery-pawn": true,
     "hit-kingpin-bowling": true,
     "impounded-vehicle": true,
-    "veteran-hunted": true
+    "veteran-hunted": true,
+    "steal-vehicles-for-moses": true,
+    "collect-moses-gift": true
   },
   "counts": {
     "shipwrecks": 6,
