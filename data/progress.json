@@ -88,7 +88,8 @@
     "search-the-dive-sites": true,
     "check-in-with-kenton": true,
     "maritime-dispute": true,
-    "catch-a-bigger-fish": true
+    "catch-a-bigger-fish": true,
+    "ring-the-bell": true
   },
   "counts": {
     "shipwrecks": 6,
