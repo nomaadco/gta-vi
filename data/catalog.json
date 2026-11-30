@@ -1306,7 +1306,7 @@
       "id": "alert-missing-persons",
       "level": "bad",
       "title": "Finish the Kelly County missing persons case",
-      "text": "You scanned the poster in Ch 2, so it's started. Manual save first, then the warehouse east of Moses's garage.",
+      "text": "Started from the poster in Ch 2. Port Gellhorn is still red after Meet the Heders, so wait until the map clears there, then finish it.",
       "until": "miss-missing-persons",
       "after": "behind-on-payments"
     },
@@ -2935,7 +2935,7 @@
     {
       "id": "gb-missing-persons",
       "name": "Kelly County missing persons case",
-      "where": "Already started (poster scanned). Warehouse east of Moses's garage, then junkyard, trailer park, lake. Needs both Jason and Lucia. Manual save first; check Port Gellhorn isn't red on the map.",
+      "where": "Already started (poster scanned). WAIT until Port Gellhorn is no longer red on the map: it was still hot after Meet the Heders (Nov 29), so it's story heat that clears later. Then: warehouse east of Moses's garage, junkyard, trailer park, lake. Needs both Jason and Lucia. Manual save first.",
       "after": "meet-the-heders"
     },
     {
