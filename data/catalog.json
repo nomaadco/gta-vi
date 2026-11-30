@@ -1191,7 +1191,7 @@
         {
           "id": "race-against-yago-miss",
           "name": "Race Against Yago",
-          "where": "Timed. Do it as soon as it appears.",
+          "where": "Timed (hourglass). Yago texts Jason some days after Bumper to Bumper. Do it as soon as it appears: talk to Santiago, pick the Freeway Run, rent a car. 1st place pays $3,800. Counts toward Yago's Strangers and Freaks line.",
           "flag": "time"
         },
         {
@@ -1376,7 +1376,7 @@
       "total": 18,
       "need": 15,
       "reward": "50 meditations: Fast Forward filter. Every spot: Positive Mental Attitude trophy.",
-      "note": "10 spots. Mount Kalaga summit opens last.",
+      "note": "18 meditations at 10 spots. Jason's house balcony counts once and is Chapter 1 only. 8 spots count twice (once as Jason, once as Lucia; doubling only from Coffee Break in Ch 2): Smooth Sand (sandbar off west Capri, Mariana), Swamp (Buckskin Swamp dock by a lookout tower, Kelly), Worn Stone (Camp Moonflower, Emerald River, Kelly), Red Rocks (Manifest Canyon where the train tracks cross the highway), Water Wheel (old paper mill, south Moreau, Lummox), Jutting Cliff (tower over a mine, Mount Kalaga National Park), Waterfall (northwest of Tallaloko, Lummox), Seaside (rocky beach east of Waning Sands, Leonard). Ascent on the Mount Kalaga summit opens last, after every other spot.",
       "weight": 1
     },
     {
@@ -2879,6 +2879,24 @@
       "name": "GTA 6 Roadmap: tracking progress",
       "url": "https://gta6roadmap.com/gta-6-guides/gta-6-beginner-guide/how-to-track-gta-6-progress/",
       "for": "Why progress can't sync automatically"
+    },
+    {
+      "group": "Collectibles",
+      "name": "Beebom: all meditation spot locations",
+      "url": "https://beebom.com/gta-6-meditation-spots-locations/",
+      "for": "Meditation spot list, Ch 1 balcony warning, 15 of 18 for 100%"
+    },
+    {
+      "group": "Collectibles",
+      "name": "Bloxodes: meditation spots",
+      "url": "https://bloxodes.com/wiki/gta-6/meditation-spots",
+      "for": "Meditation spots by county, who can do each, doubling after Coffee Break"
+    },
+    {
+      "group": "Missables",
+      "name": "Bloxodes: missable trophies and missions",
+      "url": "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
+      "for": "Race Against Yago steps, payout and trophy link"
     }
   ],
   "sourcesNote": "Map and pins are our own drawing. Nothing is copied from GTA Base or other sites' maps. Where guides disagree, the tracker goes with the majority and adds a note.",
